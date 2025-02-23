@@ -37,7 +37,7 @@ Because of the integration with Github, task are called "issues" in the context 
 
 ### Creating a New Issue
 
-New issues can be created in the `issues` tab in the header of the [main repository](https://github.com/GillesVanPellicom/PE2-laravel), by pressing the button `new issue` in the top-right corner of this page. You will now see a modal with available templates:
+First, navigate to the `issues` tab in the header of the [main repository](https://github.com/GillesVanPellicom/PE2-laravel). Next, create a new issue by pressing the button `new issue` in the top-right corner of this page. You will now see a modal with available templates:
 
 ![image](https://github.com/user-attachments/assets/4eda30bd-656f-4569-9436-19f3493eac5f)
 
@@ -45,15 +45,15 @@ Press the "Create new uninitialized task" option. You'll now get a modal to crea
 
 ![image](https://github.com/user-attachments/assets/f562927e-fd9f-4d10-8fdc-285246d4d6a6)
 
-Now fill in the issue title and the description.
+Complete the initial creation by filling in the issue title and the description.
 
 When creating issues, try not to overgeneralize. E.g.: don't just add one large issue "Customer Portal", but add multiple smaller issues like "Customer Portal - initial UI proof of concept".
 
-Now press the `create` button.
+Press the `create` button.
 
 Now that your issue has been created, you will be redirected to the issue detail page. The issue will now automatically become visible in the project as an "Uninitialized" issue. This signals that the setup of this issue is not yet complete. To complete this, go to the sidebar to the right of the page issue detail page.
 
-First, you should assign yourself to the issue. This is you taking ownership of the issue. You can also leave this option blank to make this an open task in the backlog. This way, when another team member doesn't know what to do, he can take ownership of one of these tasks.
+First, you should assign yourself to the issue. This is you taking ownership of the issue. You can also leave this option blank to make this an open task in the backlog. This way, when another team member doesn't know what to do, he can take ownership of one of said task.
 
 ![image](https://github.com/user-attachments/assets/fa7181b7-89f1-48e1-b2e6-9dd0477988e0)
 
@@ -61,7 +61,7 @@ Next, unfold the project config found in the same sidebar. This will look like s
 
 ![image](https://github.com/user-attachments/assets/9caa6494-5d7d-47c1-a5b1-6aa4ce8cafa9)
 
-You now need to fill in all the relevant information to track the issue like so:
+You now need to fill in all the relevant information to track the issue. Don't forget to change the "uninitialized" tag.
 
 ![image](https://github.com/user-attachments/assets/0d842b60-8e5c-4a55-96b8-1b0632f092f1)
 

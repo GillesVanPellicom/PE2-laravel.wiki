@@ -13,9 +13,9 @@ For this project we use Github projects to track the current sprint, backlog, ow
 
 ## Storypoints
 
-The difficulty of a task is measured by the number of story points assigned to it. By convention, story points range from 1 to 5, where 1 represents a relatively trivial task and 5 corresponds to 15+ hours of heavy work. 
+The difficulty of a task is measured by the number of storypoints assigned to it. By convention, storypoints range from 1 to 5, where 1 represents a relatively trivial task and 5 corresponds to 15+ hours of heavy work. 
 
-Each team member independently assigns story points to their tasks based on what they deem fair relative to the norm. These assignments are publicly visible and subject to random, unscheduled reviews by the entire team. This approach eliminates the need for weekly story point meetings while maintaining oversight to prevent misuse of the system. 
+Each team member independently assigns storypoints to their tasks based on what they deem fair relative to the norm. These assignments are publicly visible and subject to random, unscheduled reviews by any member from the entire team. This approach eliminates the need for weekly story point meetings while maintaining oversight to prevent misuse of the system. 
 
 In case you disagree with a storypoint assesment, discuss it with the team before making alterations.
 
@@ -37,17 +37,17 @@ Because of the integration with Github, task are called "issues" in the context 
 
 ### Creating a New Issue
 
-When creating issues, try not to overgeneralize. E.g.: don't just add one large issue "Customer Portal", but add multiple smaller issues like "Customer Portal - initial UI proof of concept"
+When creating issues, try not to overgeneralize. E.g.: don't just add one large issue "Customer Portal", but add multiple smaller issues like "Customer Portal - initial UI proof of concept".
 
 PLACEHOLDER FOR TEMPLATE
 
-Now that your issue has been created, you will be redirected to the issue page. The issue will also be visible in the project as an "Uninitialized" issue. This signals that the setup of this issue is not yet complete. This can be done in the sidebar to the right of the page.
+Now that your issue has been created, you will be redirected to the issue detail page. The issue will now automatically become visible in the project as an "Uninitialized" issue. This signals that the setup of this issue is not yet complete. To complete this, go to the sidebar to the right of the page issue detail page.
 
 First, you should assign yourself to the issue. This is you taking ownership of the issue.
 
 ![image](https://github.com/user-attachments/assets/fa7181b7-89f1-48e1-b2e6-9dd0477988e0)
 
-Next, open up the project config. This will look like so:
+Next, unfold the project config found in the same sidebar. This will look like so:
 
 ![image](https://github.com/user-attachments/assets/9caa6494-5d7d-47c1-a5b1-6aa4ce8cafa9)
 

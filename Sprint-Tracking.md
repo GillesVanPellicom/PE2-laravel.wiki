@@ -35,6 +35,8 @@ Once there, you will see three distinct tabs:
 
 Because of the integration with Github, task are called "issues" in the context of this project.
 
+> Do not add test issues, as issues can't be deleted.
+
 ### Creating a New Issue
 
 First, navigate to the `issues` tab in the header of the [main repository](https://github.com/GillesVanPellicom/PE2-laravel). Next, create a new issue by pressing the button `new issue` in the top-right corner of this page. You will now see a modal with available templates:

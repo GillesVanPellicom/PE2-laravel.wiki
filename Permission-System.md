@@ -6,7 +6,7 @@ This project uses a [Role-Based Access Control (RBAC)](https://en.wikipedia.org/
 
 ## Roles and Permissions Seeder
 
-All roles and permissions are defined in [RolesAndPermissionsSeeder.php](/database/seeders/RolesAndPermissionsSeeder.php). There you can add your own roles and permissions as needed by your department.
+All roles and permissions are defined in [RolesAndPermissionsSeeder.php](https://github.com/GillesVanPellicom/PE2-laravel/blob/main/database/seeders/RolesAndPermissionsSeeder.php). There you can add your own roles and permissions as needed by your department.
 
 ## Updating / initializing permission system
 
@@ -60,7 +60,7 @@ The system will also clearly tell you where something went wrong. This looks lik
 
 ## Adding your own permissions
 
-To add your own permissions, you can define them in the `$permissions` array at the top of [RolesAndPermissionsSeeder.php](/database/seeders/RolesAndPermissionsSeeder.php), under `Definitions`. Add them to the already existing array, don't create your own array. They will get automatically initialized when the seed command is run.
+To add your own permissions, you can define them in the `$permissions` array at the top of [RolesAndPermissionsSeeder.php](https://github.com/GillesVanPellicom/PE2-laravel/blob/main/database/seeders/RolesAndPermissionsSeeder.php), under `Definitions`. Add them to the already existing array, don't create your own array. They will get automatically initialized when the seed command is run.
 
 Following is an example of the pre-existing permissions array filled with an example permission block from the distribution center department:
 
@@ -146,7 +146,7 @@ Avoid special characters, keep to alphanumeric
 
 Roles are a predefined set of permissions that can be assigned to users. One role may be assigned to multiple user, but a user can only have one role at a time.
 
-To add your own roles, you can define them in the `$roles` array at the top of [RolesAndPermissionsSeeder.php](/database/seeders/RolesAndPermissionsSeeder.php), under `Definitions`. Add them to the already existing array, don't create your own array. They will get automatically initialized when the seed command is run.
+To add your own roles, you can define them in the `$roles` array at the top of [RolesAndPermissionsSeeder.php](https://github.com/GillesVanPellicom/PE2-laravel/blob/main/database/seeders/RolesAndPermissionsSeeder.php), under `Definitions`. Add them to the already existing array, don't create your own array. They will get automatically initialized when the seed command is run.
 
 ```php
   private array $role = [
@@ -172,7 +172,7 @@ A special permission wildcard (`*`) exists to give a role access to all permissi
 
 Role inheritance is a way to easily give a child role access to all permissions from a parent role. This is useful when you have multiple roles that share a lot of permissions, but also require some unique permissions.
 
-To add your own inheritance, you can define them in the `$roleInheritance` array at the top of [RolesAndPermissionsSeeder.php](/database/seeders/RolesAndPermissionsSeeder.php), under `Definitions`. Add them to the already existing array, don't create your own array. They will get automatically initialized when the seed command is run.
+To add your own inheritance, you can define them in the `$roleInheritance` array at the top of [RolesAndPermissionsSeeder.php](https://github.com/GillesVanPellicom/PE2-laravel/blob/main/database/seeders/RolesAndPermissionsSeeder.php), under `Definitions`. Add them to the already existing array, don't create your own array. They will get automatically initialized when the seed command is run.
 
 ```php
   // BEGIN: distribution center inheritance

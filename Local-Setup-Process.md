@@ -65,7 +65,7 @@ php artisan <xyz>
 
 If you tried running artisan commands outside of this shell, some of them might work, but all commands requiring the database will fail.
 
-Remember, you will have to run this command every time you open a new terminal window.
+Remember, you will have to run this command every time you open a new terminal window where you want to run artisan commands.
 
 ### Finalize setup
 

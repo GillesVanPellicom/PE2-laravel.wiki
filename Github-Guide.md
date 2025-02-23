@@ -21,7 +21,7 @@ To illustrate further, here are two video options. If you're not well versed in 
 
 - **The short videos**: Two videos when combined are about 11 minutes long. Don't pay attention to commands, our workflow is different. Focus on the concepts explained. [Video 1](https://www.youtube.com/watch?v=hwP7WQkmECE), [Video 2](https://www.youtube.com/watch?v=RzYJvSnzlMk). The commands are explained later in this guide.
 
-- **The big "I really want to learn git but I've been putting it off for 4 years now" video**: 1 hour long. For if you *really* want to be an asset to the team. [Long video](https://www.youtube.com/watch?v=8JJ101D3knE).
+- **The big "I want to become a github master" video**: 1 hour long. For if you *really* want to be an asset to the team. [Long video](https://www.youtube.com/watch?v=8JJ101D3knE).
 
 
 ## 1) Git setup

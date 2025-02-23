@@ -18,7 +18,7 @@ Git is a version control system (VCS), which means it helps manage changes to fi
 
 ## 1) Git setup
 
-> If you followed the [Local Setup Guide](/docs/setup.md), you can skip to the procedure.
+> If you followed the [Local Setup Guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process), you can skip the setup and move on to procedure.
 
 
 Git is the version control system we will be using for this project. If you don't have git installed on your machine, you can download it [here](https://git-scm.com/downloads).
@@ -51,7 +51,7 @@ Navigate to the directory where you want to store the project and run the follow
 git clone https://github.com/GillesVanPellicom/PE2-laravel/
 ```
 
-If you are reading this step and didn't skip to step the procedure, you probably didn't follow the [Local Setup Guide](/docs/setup.md), and have chosen to use your own solution to run the project. Before continuing, make sure you get your instance of the project running, since otherwise there is a chance you'll lose work by having to do trial-and-error.
+If you are reading this step and didn't skip to step the procedure, you probably didn't follow the [Local Setup Guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process), and have chosen to use your own solution to run the project. Before continuing, make sure you get your instance of the project running, since otherwise there is a chance you'll lose work by having to do trial-and-error.
 
 Git should recognise this as a local repository and initialize local version control. You can test this like so:
 

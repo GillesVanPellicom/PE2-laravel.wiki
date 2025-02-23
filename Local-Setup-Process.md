@@ -1,5 +1,3 @@
-# Local Setup Process
-
 The default method for running this project is within a Docker container. Docker simplifies the sharing of a fully pre-configured development environment across the team, effectively preventing the classic “but it works on my machine” issue. By maintaining a single, consistent environment using the main branch, any necessary configuration changes made by one team member will automatically propagate to everyone through GitHub, ensuring mostly seamless updates and consistency.
 
 > In this guide I'm using a lot of general terms such as "terminal", since this guide is supposed to be OS-neutral. Obviously substitute these for their correct counterparts. In this case bash, powershell, zsh or whichever flavor terminal comes with your OS.

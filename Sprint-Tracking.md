@@ -37,6 +37,8 @@ Because of the integration with Github, task are called "issues" in the context 
 
 ### Creating a New Issue
 
+When creating issues, try not to overgeneralize. E.g.: don't just add one large issue "Customer Portal", but add multiple smaller issues like "Customer Portal - initial UI proof of concept"
+
 PLACEHOLDER FOR TEMPLATE
 
 Now that your issue has been created, you will be redirected to the issue page. The issue will also be visible in the project as an "Uninitialized" issue. This signals that the setup of this issue is not yet complete. This can be done in the sidebar to the right of the page.

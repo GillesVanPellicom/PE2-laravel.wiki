@@ -4,6 +4,21 @@ For this project we use Github projects to track the current sprint, backlog, ow
 
 > VERY IMPORTANT: Because there is no true manager role in our team, I was required to give everyone full read/write permissions to the project. This means you can not only edit your own items but also those from everyone else. Please be mindful of this. Also please know that settings such as views, view configurations, layouts, renaming views, deleting views, project settings, fields, workflows, filterings, etc... are all GLOBAL. Meaning that while it might look like you are changing this for you alone, you are changing these settings for everyone. I can not stress enough how many problems it will cause if changes are made for the entire team. Do not touch anything not explicitly explained to you in the guide. If you still feel like you have the need to change something, contact r0997008 (@Gilles).
 
+## Terminology
+
+- **Sprint**: a development cycle. Ours is two weeks long.
+- **Backlog**: the pile of features yet to be implemented.
+- **Storyponts**: a way of measuring the difficulty of a task. Used to rate our individual performance.
+- **Ownership**: the person currently handeling a task. E.g.: "Josh has ownership over task A".
+
+## Storypoints
+
+The difficulty of a task is measured by the number of story points assigned to it. By convention, story points range from 1 to 5, where 1 represents a relatively trivial task and 5 corresponds to 15+ hours of heavy work. 
+
+Each team member independently assigns story points to their tasks based on what they deem fair relative to the norm. These assignments are publicly visible and subject to random, unscheduled reviews by the entire team. This approach eliminates the need for weekly story point meetings while maintaining oversight to prevent misuse of the system. 
+
+In case you disagree with a storypoint assesment, discuss it with the team before making alterations.
+
 ## Introduction
 
 The project can be found [here](https://github.com/users/GillesVanPellicom/projects/1/views/8). You could also navigate to the project by going to the [main repository](https://github.com/GillesVanPellicom/PE2-laravel), and pressing the `projects` tab in the header.

@@ -55,7 +55,7 @@ Press the `create` button.
 
 Now that your issue has been created, you will be redirected to the issue detail page. The issue will now automatically become visible in the project as an "Uninitialized" issue. This signals that the setup of this issue is not yet complete. To complete this, go to the sidebar to the right of the page issue detail page.
 
-First, you should assign yourself to the issue. This is you taking ownership of the issue. You can also leave this option blank to make this an open task in the backlog. This way, when another team member doesn't know what to do, he can take ownership of one of said task.
+First, you should assign yourself to the issue. This is you taking ownership of the issue. You can also leave this option blank to make this an open task in the backlog. This way, when another team member doesn't know what to do, he can take ownership of one of said task. Do not forget this step, as without ownership, a task's storypoints won't be awarded to you.
 
 ![image](https://github.com/user-attachments/assets/fa7181b7-89f1-48e1-b2e6-9dd0477988e0)
 

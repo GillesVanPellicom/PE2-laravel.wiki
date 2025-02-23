@@ -13,22 +13,22 @@ For this project we use Github projects to track the current sprint, backlog, ow
 
 ## Storypoints
 
-The difficulty of a task is measured by the number of storypoints assigned to it. By convention, storypoints range from 1 to 5, where 1 represents a relatively trivial task and 5 corresponds to 15+ hours of heavy work. 
+The difficulty of a task is measured by the number of storypoints assigned to it. By convention, storypoints range from 1 to 5, where 1 represents a relatively trivial task and 5 corresponds to 15+ hours of heavy work.
 
-Each team member independently assigns storypoints to their tasks based on what they deem fair relative to the norm. These assignments are publicly visible and subject to random, unscheduled reviews by any member from the entire team. This approach eliminates the need for weekly story point meetings while maintaining oversight to prevent misuse of the system. 
+Each team member independently assigns storypoints to their tasks based on what they deem fair relative to the norm. These assignments are publicly visible and subject to random, unscheduled reviews by any member from the entire team. This approach eliminates the need for weekly story point meetings while maintaining oversight to prevent misuse of the system.
 
-In case you disagree with a storypoint assesment, discuss it with the team before making alterations.
+In case you disagree with a storypoint assessment, discuss it with the team before making alterations.
 
 ## Introduction
 
 The project can be found [here](https://github.com/users/GillesVanPellicom/projects/1/views/8). You could also navigate to the project by going to the [main repository](https://github.com/GillesVanPellicom/PE2-laravel), and pressing the `projects` tab in the header.
 
-Once there, you will see three distinct tabs: 
+Once there, you will see three distinct tabs:
 
 ![image](https://github.com/user-attachments/assets/7bdaf9e8-832d-4834-a11d-3839d718ef3e)
 
 - **[Backlog](https://github.com/users/GillesVanPellicom/projects/1/views/8)**: An overview of all tasks sorted by department. They are further sorted by priority. You can filter by specific sprints in the side-panel.
-- **[My Sprint](https://github.com/users/GillesVanPellicom/projects/1/views/13)**: An overview of all tasks you have ownership over, sorted by priority, for the current sprint. You can filter by completion state in the side-panel. If tasks are not yet completed and the next sprint starts, those task will not be removed, but they will become invisible on this page. 
+- **[My Sprint](https://github.com/users/GillesVanPellicom/projects/1/views/13)**: An overview of all tasks you have ownership over, sorted by priority, for the current sprint. You can filter by completion state in the side-panel. If tasks are not yet completed and the next sprint starts, those task will not be removed, but they will become invisible on this page.
 - **[Team](https://github.com/users/GillesVanPellicom/projects/1/views/17)**: A table view of all tasks sorted by team member. You can filter for a specific member in the side-panel. This view is handy to check if you agree with the storypoints.
 
 ## Tasks

@@ -15,6 +15,14 @@ Git is a version control system (VCS), which means it helps manage changes to fi
 5. **Delta**: The difference between two commits. Commit_2 - Commit_1 = delta. This is what git uses to track changes.
 6. **Branch**: A branch is a parallel version of your repository. You split off another branch, so your new branch will have code stuck in time at that point. You can create a branch to work on a new feature without affecting the development branches. Once you are done, you can merge the branch back into the development branch.
 
+### Video
+
+To illustrate further, here are two video options. If you're not well versed in the theory of version control systems, you should really watch at least one set.
+
+- **The short videos**: Two videos when combined are about 11 minutes long. Don't pay attention to commands, our workflow is different. Focus on the concepts explained. [Video 1](https://www.youtube.com/watch?v=hwP7WQkmECE), [Video 2](https://www.youtube.com/watch?v=RzYJvSnzlMk). The commands are explained later in this guide.
+
+- **The big "I really want to learn git but I've been putting it off for 4 years now" video**: 1 hour long. For if you *really* want to be an asset to the team. [Long video](https://www.youtube.com/watch?v=8JJ101D3knE).
+
 
 ## 1) Git setup
 

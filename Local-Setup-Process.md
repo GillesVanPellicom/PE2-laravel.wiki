@@ -4,6 +4,8 @@ The default method for running this project is within a Docker container. Docker
 
 With the preamble out of the way, here's a step-by-step guide on how to set up a local development environment for our project using Docker.
 
+> If you already have a solution to run the project installed, make sure to turn this off. This will cause port conflicts and lead to errors.
+
 ## 1) Install Docker
 
 Go to [this link](https://www.docker.com/products/docker-desktop/) and download the correct installer for your device. Follow the provided instructions until you find yourself in the docker desktop dashboard. Make sure that if the installer asks you something about "PATH" or "shell" to check that option. This will make it so you can run CLI commands in the terminal. Restart your device if the installer hasn't asked you to do so already.

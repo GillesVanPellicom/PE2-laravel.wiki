@@ -1,7 +1,7 @@
 This wiki is the central hub for documentation related to our project. Here, you’ll find help pages covering project-specific code, guidelines, and other topics relevant to our work. The goal is to ensure smooth collaboration and provide a reference for team members working on different parts of the project.
 
 ## Getting Started
-- Looking for documentation? Browse the pages in the sidebar or use the search function or take a look at the table of contents down below.
+- Looking for documentation? Take a look at the table of contents below or search for pages in the sidebar.
 - Need help? Check the existing pages first, then ask in the team’s communication channels if you don’t find what you need.
 - Want to contribute? Add useful documentation to help the team, following the contribution guidelines as described below.
 

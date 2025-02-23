@@ -1,5 +1,3 @@
-# Permission System
-
 This project uses a [Role-Based Access Control (RBAC)](https://en.wikipedia.org/wiki/Role-based_access_control) permission system. Below is a guide on how to use and extend the permission system.
 
 ### ⚠️ NOTICE

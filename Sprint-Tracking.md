@@ -13,7 +13,7 @@ For this project we use Github projects to track the current sprint, backlog, ow
 
 ## Storypoints
 
-The difficulty of a task is measured by the number of storypoints assigned to it. By convention, storypoints range from 1 to 5, where 1 represents a relatively trivial task and 5 corresponds to 15+ hours of heavy work.
+The difficulty of a task is measured by the number of storypoints assigned to it. By convention, storypoints range from 1 to 5, where 1 represents a relatively trivial task and 5 corresponds to 8+ hours of heavy work.
 
 Each team member independently assigns storypoints to their tasks based on what they deem fair relative to the norm. These assignments are publicly visible and subject to random, unscheduled reviews by any member from the entire team. This approach eliminates the need for weekly story point meetings while maintaining oversight to prevent misuse of the system.
 

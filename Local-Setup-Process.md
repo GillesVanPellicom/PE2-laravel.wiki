@@ -20,7 +20,7 @@ If you see something along the lines of "this is how you use the command" and no
 
 ## 2) Clone the repository
 
-For this step, I'm assuming you already have [git](https://git-scm.com/downloads) installed and that you are already logged in to Github on git. If not, complete [step 1 and 2 from this guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Github-Guide) first.
+For this step, I'm assuming you already have [git](https://git-scm.com/downloads) installed and that you are already logged in to Github on git. If not, complete [step 1 from this guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Github-Guide) first.
 
 Navigate to the directory where you want to store the project and run the following command:
 

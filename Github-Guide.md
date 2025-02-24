@@ -2,6 +2,10 @@ This guide will start by covering the basics of github required for this project
 
 ## Understanding Git: The Basics
 
+### The most important thing
+
+While git and github are extremely handy tools for collaboration, you can also make a lot of mistakes. When you make a mistake in github, you don't just shoot yourself in the foot, you shoot your entire leg off and give the entire team a concussion because of the blast wave. Never simply copy paste commands from the internet not knowing what it does thinking "Well I sure do hope this fixes my issue.". Ask people if you're unsure.
+
 ### What is git?
 
 Git is a version control system (VCS), which means it helps manage changes to files over time. It allows multiple people to work on the same project simultaneously without overwriting each other’s work. Also, in case of an error, you can revert to a previous version of your project. Never again do you need to figure out what you changed to break your code in order to reverse it, there's a command for that.
@@ -90,7 +94,8 @@ Ensure you are on the `development` branch and up to date:
 git checkout development  # Switch to the development branch
 git pull origin development  # Fetch and merge the latest changes from the remote repository
 ```
-This ensures that you are working with the most recent codebase before making any modifications.
+
+You need to be in this branch because this is where you will create your own branch with the feature you're working on.
 
 ### 3) Create a Feature Branch
 Always create a new branch from `development` for any feature or bug fix:
@@ -99,9 +104,11 @@ git checkout -b <surname>-<feature name>  # Create and switch to a new feature b
 ```
 This isolates your changes from the main development branch, making it easier to manage code updates and avoid conflicts.
 
-Make sure to replace `<surname>_<feature name>`:
+> Never, under any circumstance, work directly in the development branch. This leads to a lot of problems. Any time you work on a new feature, make a feature branch.
 
-- **<surname>**: your first name.
+Make sure to replace `<name>_<feature name>`:
+
+- **<name>**: your first name.
 - **<feature name>**: the name of the feature you're using this branch for.
 
 E.g.: `gilles_manager-UI`
@@ -109,7 +116,7 @@ E.g.: `gilles_manager-UI`
 ### 4) Work on Your Changes
 Make modifications to the code and stage them:
 ```sh
-git add <file1> <file2>  # Stage specific files for commit
+git add <file1> <file2> ...  # Stage specific files for commit
 ```
 Once changes are staged, commit them with a descriptive message:
 ```sh
@@ -117,7 +124,7 @@ git commit -m "Descriptive commit message"  # Save changes locally with a meanin
 ```
 This saves your changes locally, allowing you to track progress before pushing to the remote repository.
 
-Be sure to keep your commits to only one thing at a time, so that other people are able to check your work if required. Don't work on 4 features for one day, put them all in one commit at the end of the day and push them to the branch. Every substantial isolated change get's it's own commit.
+Be sure to keep your commits to only one thing at a time, so that other people are able to check your work if required. Don't work on 9 features for one day, complete only two of them, put them all in one commit at the end of the day and push them to the branch. Every substantial isolated change gets its own commit.
 
 ### 5) Push Your Changes
 Push your feature branch to the remote repository:
@@ -126,7 +133,9 @@ git push origin feature-branch-name  # Upload your changes to the remote reposit
 ```
 This makes your branch available to other team members and allows for collaboration.
 
-### 6) Open a Pull Request (PR)
+### 6) Open a Pull Request (PR) (If Necessary)
+
+Only required in certain cases. You can skip this section until required.
 - Go to GitHub.
 - Navigate to the repository.
 - Open a pull request from `feature-branch-name` into `development`.

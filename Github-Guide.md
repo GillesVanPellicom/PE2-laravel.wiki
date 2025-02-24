@@ -158,7 +158,7 @@ git rebase development  # Reapply your changes on top of the latest development 
 If conflicts arise, resolve them manually, commit the resolution, and continue with development.
 
 ### 8. Merge and Delete Feature Branch
-Once your PR is approved and merged into `development`:
+Once you have merged into `development`:
 - Delete the branch locally:
   ```sh
   git branch -d feature-branch-name  # Remove the branch from your local system

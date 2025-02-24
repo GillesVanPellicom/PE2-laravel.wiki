@@ -35,7 +35,7 @@ Once there, you will see three distinct tabs:
 
 Because of the integration with Github, task are called "issues" in the context of this project.
 
-> Do not add test issues, as issues can't be deleted.
+> Issues can't be easly deleted in this case and Github will throw a temper tantrum. Don't just add an issue to see how the system works.
 
 ### Creating a New Issue
 

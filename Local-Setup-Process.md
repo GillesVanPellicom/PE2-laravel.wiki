@@ -72,9 +72,7 @@ Pay close attention to which steps you are supposed to follow and which ones are
 
 - [Windows installer](https://desktop.docker.com/win/main/amd64/178610/Docker%20Desktop%20Installer.exe) (v4.37.1)
 
-If you don't already have Docker installed, just follow the instructions in the installer and skip to step "Test Docker". Else, continue reading.
-
-If you already had Docker installed, continue reading. Else, skip to step "Test Docker".
+If you already had Docker installed, continue reading. Else, follow the instructions in the installer and then skip to step "Test Docker".
 
 There currently exists a bug in the newest version of docker. You'll have to downgrade. Rename the installer you've just downloaded to `ddi.exe`. Now run the following command:
 

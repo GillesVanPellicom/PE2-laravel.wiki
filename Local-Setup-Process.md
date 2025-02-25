@@ -12,7 +12,7 @@ With the preamble out of the way, here's a step-by-step guide on how to set up a
 
 > If you already have the **latest** version of WSL installed, skip to the "Install Ubuntu" step.
 
-For this step, I'm assuming virtualisation is enabled in your device BIOS.
+For this step, I'm assuming virtualization is enabled in your device BIOS.
 
 Open a powershell terminal in administrator mode.
 
@@ -46,7 +46,7 @@ wsl --set-default-version 2
 
 > If you already have Ubuntu WSL installed, skip this step.
 
-Instal Ubuntu from the Microsoft Store and follow install instructions
+Install Ubuntu from the Microsoft Store and follow install instructions
 
 Run this command to verify your installation.
 
@@ -72,6 +72,8 @@ Pay close attention to which steps you are supposed to follow and which ones are
 
 - [Windows installer](https://desktop.docker.com/win/main/amd64/178610/Docker%20Desktop%20Installer.exe) (v4.37.1)
 
+Also follow these steps if you already have docker installed.
+
 Follow the instructions in the installer.
 
 If you already had Docker installed, continue reading. Else, skip to step "Test Docker".
@@ -88,7 +90,7 @@ Your Docker version is now successfully downgraded, go to step "Test Docker"
 
 **IMPORTANT:**
 
-Once docker is installed, DO NOT UPDATE. When the app opens, immediatly go to "Settings > Software updates" and turn off "Always download updates". The newest version at the time of writing has a fatal bug.
+Once docker is installed, DO NOT UPDATE. When the app opens, immediately go to "Settings > Software updates" and turn off "Always download updates". The newest version at the time of writing has a fatal bug.
 
 ### MacOS, Linux:
 

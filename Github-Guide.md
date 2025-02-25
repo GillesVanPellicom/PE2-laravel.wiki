@@ -27,7 +27,6 @@ To illustrate further, here are two video options. If you're not well versed in 
 
 - **The big "I want to become a github master" video**: 1 hour long. For if you *really* want to be an asset to the team. [Long video](https://www.youtube.com/watch?v=8JJ101D3knE).
 
-
 ## 1) Git setup
 
 > If you followed the [Local Setup Guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process), you can skip the setup and move on to procedure.
@@ -39,15 +38,14 @@ The distinction between git and Github is important. Git is the actual VCS, whil
 
 In order to be able to interact with our Github repository, you'll need to be logged in with your Github account on git. To get this started, input the following commands:
 
-```bash
+```sh
 git config --global user.name "Your name here"
 git config --global user.email "youremailhere@example.com"
 ```
+
 Replace the name and email with your own.
 
-Your name will be displayed on your commits, and your email is used to associate your commits with your Github account.
-Make sure to use your real surname here, as this will be displayed on your commits.
-Also make sure to use the email address associated with your Github account, this will not work otherwise.
+Your name will be displayed on your commits, and your email is used to associate your commits with your Github account. Make sure to use your real surname here, as this will be displayed on your commits. Also make sure to use the email address associated with your Github account, this will not work otherwise.
 
 Next time you use a git command which requires authentication, Github will prompt you to log in. Follow these instructions.
 
@@ -55,11 +53,11 @@ For security, Github has disabled password-based authentication. You'll have to 
 
 ## 2) Cloning the repository
 
-Now we will make a local copy of the repository on your machine. This is called cloning. 
+Now we will make a local copy of the repository on your machine. This is called cloning.
 
 Navigate to the directory where you want to store the project and run the following command:
 
-```bash
+```sh
 git clone https://github.com/GillesVanPellicom/PE2-laravel/
 ```
 
@@ -67,7 +65,7 @@ If you are reading this step and didn't skip to step the procedure, you probably
 
 Git should recognise this as a local repository and initialize local version control. You can test this like so:
 
-```bash
+```sh
 git status
 ```
 
@@ -77,8 +75,8 @@ The `git status` command can be used to see the current status of the branch you
 
 ## Procedure
 
-
 ### 1) Overview
+
 In this guide, we'll cover how to use Git in a team environment where everyone works off the `development` branch and creates feature branches for individual tasks. The key commands we'll focus on are:
 
 - `commit`
@@ -88,8 +86,9 @@ In this guide, we'll cover how to use Git in a team environment where everyone w
 - `branch`
 
 ### 2) Ensure You Have the Latest Code
-By default, git will place you in the `main` branch, but since you are not allowed to push to this branch for integrity reasons, you'll have to switch.
-Ensure you are on the `development` branch and up to date:
+
+By default, git will place you in the `main` branch, but since you are not allowed to push to this branch for integrity reasons, you'll have to switch. Ensure you are on the `development` branch and up to date:
+
 ```sh
 git checkout development  # Switch to the development branch
 git pull origin development  # Fetch and merge the latest changes from the remote repository
@@ -98,10 +97,13 @@ git pull origin development  # Fetch and merge the latest changes from the remot
 You need to be in this branch because this is where you will create your own branch with the feature you're working on.
 
 ### 3) Create a Feature Branch
+
 Always create a new branch from `development` for any feature or bug fix:
+
 ```sh
 git checkout -b <surname>-<feature name>  # Create and switch to a new feature branch
 ```
+
 This isolates your changes from the main development branch, making it easier to manage code updates and avoid conflicts.
 
 > Never, under any circumstance, work directly in the development branch. This leads to a lot of problems. Any time you work on a new feature, make a feature branch.
@@ -114,28 +116,37 @@ Make sure to replace `<name>_<feature name>`:
 E.g.: `gilles_manager-UI`
 
 ### 4) Work on Your Changes
+
 Make modifications to the code and stage them:
+
 ```sh
 git add <file1> <file2> ...  # Stage specific files for commit
 ```
+
 Once changes are staged, commit them with a descriptive message:
+
 ```sh
 git commit -m "Descriptive commit message"  # Save changes locally with a meaningful message, no emoji's >:(
 ```
+
 This saves your changes locally, allowing you to track progress before pushing to the remote repository.
 
 Be sure to keep your commits to only one thing at a time, so that other people are able to check your work if required. Don't work on 9 features for one day, complete only two of them, put them all in one commit at the end of the day and push them to the branch. Every substantial isolated change gets its own commit.
 
 ### 5) Push Your Changes
+
 Push your feature branch to the remote repository:
+
 ```sh
 git push origin feature-branch-name  # Upload your changes to the remote repository
 ```
+
 This makes your branch available to other team members and allows for collaboration.
 
 ### 6) Open a Pull Request (PR) (If Necessary)
 
 Only required in certain cases. You can skip this section until required.
+
 - Go to GitHub.
 - Navigate to the repository.
 - Open a pull request from `feature-branch-name` into `development`.
@@ -144,21 +155,28 @@ Only required in certain cases. You can skip this section until required.
 A pull request allows your team to review your code, suggest improvements, and approve changes before merging into the main branch.
 
 ### 7) Sync Your Branch with Development (If Necessary)
+
 If new commits are added to `development` while you are working, you must sync your branch:
+
 ```sh
 git checkout development  # Switch to the development branch
 git pull origin development  # Fetch and merge the latest changes
 git checkout feature-branch-name  # Switch back to your feature branch
 git merge development  # Merge the latest development changes into your feature branch
 ```
+
 Alternatively, you can use rebase to keep a cleaner commit history:
+
 ```sh
 git rebase development  # Reapply your changes on top of the latest development branch
 ```
+
 If conflicts arise, resolve them manually, commit the resolution, and continue with development.
 
 ### 8. Merge and Delete Feature Branch
+
 Once you have merged into `development`:
+
 - Delete the branch locally:
   ```sh
   git branch -d feature-branch-name  # Remove the branch from your local system
@@ -171,14 +189,18 @@ Once you have merged into `development`:
 This keeps the repository clean and prevents unnecessary branches from accumulating.
 
 ### 9) Keep Your Local Development Branch Updated
+
 Regularly pull the latest changes from `development` to stay up to date:
+
 ```sh
 git checkout development  # Switch to the development branch
 git pull origin development  # Fetch and merge the latest updates
 ```
+
 Keeping your local development branch updated ensures that you are working with the latest version of the codebase, reducing conflicts when merging changes.
 
 ## Additional Notes
+
 - Always ensure `development` is up to date before creating a new branch.
 - Use meaningful commit messages to help track changes.
 - Sync your feature branch with `development` if the base branch has changed significantly.

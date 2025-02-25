@@ -1,30 +1,135 @@
 The default method for running this project is within a Docker container. Docker simplifies the sharing of a fully pre-configured development environment across the team, effectively preventing the classic “but it works on my machine” issue. By maintaining a single, consistent environment using the main branch, any necessary configuration changes made by one team member will automatically propagate to everyone through GitHub, ensuring mostly seamless updates and consistency.
 
-> In this guide I'm using a lot of general terms such as "terminal", since this guide is supposed to be OS-neutral. Obviously substitute these for their correct counterparts. In this case bash, powershell, zsh or whichever flavor terminal comes with your OS.
+I'm aware that this may seem like a lot just to set up the project, but it's still easier than any of the alternatives.
+
+### ⚠️ NOTICE
+
+> There is currently a fatal bug in the newest version of docker desktop on windows only, preventing this procedure from working. Workarround steps are provided, but the instructions have now become much less clear. Pay close attention to which steps you are told to follow and which ones to skip.
 
 With the preamble out of the way, here's a step-by-step guide on how to set up a local development environment for our project using Docker.
 
-> If you already have a solution to run the project installed, make sure to turn this off. This will cause port conflicts and lead to errors.
+## (Windows only) Install WSL
+
+> If you already have the **latest** version of WSL installed, skip to the "Install Ubuntu" step.
+
+For this step, I'm assuming virtualisation is enabled in your device BIOS.
+
+Open a powershell terminal in administrator mode.
+
+Enable WSL with this command:
+
+```sh
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+```
+
+Enable VM with this command (via terminal or command prompt with Admin privileges):
+
+```sh
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+```
+
+If the following wsl commands aren't recognized, fix by rebooting your device.
+
+Update WSL:
+
+```sh
+wsl --update
+```
+
+Set WSL2 as your default version:
+
+```sh
+wsl --set-default-version 2
+```
+
+### Install Ubuntu
+
+> If you already have Ubuntu WSL installed, skip this step.
+
+Instal Ubuntu from the Microsoft Store and follow install instructions
+
+Run this command to verify your installation.
+
+```sh
+ wsl --list --verbose 
+```
+
+You should see "Ubuntu" listed as a distro.
+
+Typing in the following command should get you into your Ubuntu shell:
+
+```sh
+ wsl
+```
+
+Follow the provided instructions to set up the Ubuntu VM.
 
 ## 1) Install Docker
 
-Go to [this link](https://www.docker.com/products/docker-desktop/) and download the correct installer for your device. Follow the provided instructions until you find yourself in the docker desktop dashboard. Make sure that if the installer asks you something about "PATH" or "shell" to check that option. This will make it so you can run CLI commands in the terminal. Restart your device if the installer hasn't asked you to do so already.
+Pay close attention to which steps you are supposed to follow and which ones aren't meant for you. Go either to the "Windows" or "MacOS, Linux" sections, based on your OS.
+
+### Windows:
+
+- [Windows installer](https://desktop.docker.com/win/main/amd64/178610/Docker%20Desktop%20Installer.exe) (v4.37.1)
+
+Follow the instructions in the installer.
+
+If you already had Docker installed, continue reading. Else, skip to step "Test Docker".
+
+There currently exists a bug in the newest version of docker. You'll have to downgrade. Rename the installer you've just downloaded to `ddi.exe`. Now run the following command:
+
+```sh
+./ddi.exe install --disable-version-check
+```
+
+Follow the provided steps.
+
+Your Docker version is now successfully downgraded, go to step "Test Docker"
+
+**IMPORTANT:**
+
+Once docker is installed, DO NOT UPDATE. When the app opens, immediatly go to "Settings > Software updates" and turn off "Always download updates". The newest version at the time of writing has a fatal bug.
+
+### MacOS, Linux:
+
+- [MacOS & Linux installers](https://www.docker.com/products/docker-desktop/) (latest version)
+
+Choose the correct image for your device. Open the installer and follow the instructions.
+
+### Test Docker
 
 To test if you have successfully installed Docker, open a terminal and run the following command:
 
-```bash
+```sh
 docker
 ```
 
 If you see something along the lines of "this is how you use the command" and not "command not found", you've installed docker successfully.
 
+For future reference: Docker gives ever gives you an error among the lines of
+
+```txt
+terminating WSL distro "docker-desktop": running WSL command wsl.exe 
+C:\WINDOWS\System32\wsl.exe --terminate docker-desktop: 
+There is no distribution with the supplied name.
+```
+
+Shut down docker via task manager and run the following commands to remedy:
+
+```sh
+wsl --unregister docker-desktop
+wsl --unregister docker-desktop-data
+```
+
+Start Docker up again.
+
 ## 2) Clone the repository
 
-For this step, I'm assuming you already have [git](https://git-scm.com/downloads) installed and that you are already logged in to Github on git. If not, complete [step 1 from this guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Github-Guide) first.
+For this step, I'm assuming you already have [git](https://git-scm.com/downloads) installed and that you are already logged in to Github on git. If not, complete [step 1 and 2 from this guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Github-Guide) first.
 
 Navigate to the directory where you want to store the project and run the following command:
 
-```bash
+```sh
 git clone https://github.com/GillesVanPellicom/PE2-laravel/
 ```
 
@@ -32,17 +137,22 @@ git will now download the project and initialize local version control.
 
 ## 3) Initialize the docker container
 
-Navigate to the project root directory and run the following command:
+Navigate to the project root directory and run the appropriate commands for your OS:
 
-```bash
+```sh
+wsl # Only execute this command if your OS is windows.
+# The WSL command opens up an ubuntu shell. 
+# I've placed this "only execute when" command in front of every linux command which should be run in wsl. 
+# Obviously, if you are still in a WSL terminal session, you don't need to repeat this command.
+
 ./vendor/bin/sail up -d
 ```
 
 This will generate the docker container and start the webserver and database in the background. This process might take a while the first time. When the command has finished you should be able to see the container in the docker desktop dashboard.
 
-In the docker dashboard, you can control the container. You can stop and start the containers from here. Here you can also send container specific commands, config inspection, etc.
+In the Docker desktop dashboard, you can control the container. You can stop and start the containers from here. Here you can also send container specific commands, config inspection, etc.
 
-Although there is a "delete" button associated with the container in the dashboard, I would advise against using it. If you ever want to delete the container, look [here](#in-case-of-configuration-changes).
+Although there is a "delete" button associated with the container in the dashboard, I would advise against using it. If you ever want to delete the container, look [here](#considerations).
 
 ## 4) Initialize project
 
@@ -50,47 +160,52 @@ To finish the setup process, you'll have to run a few commands fetch/build the l
 
 ### Changes in command environment
 
-Since the project is running in a docker container, you cannot simply run the artisan command in your own terminal, since that terminal interacts with your machine and not the VM.
-To access the vm terminal run the following command:
+Since the project is running in a docker container, you cannot simply run the artisan command in your own terminal, since that terminal interacts with your machine and not the VM. To access the VM terminal run the following command:
 
-```bash
+```sh
+wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail shell
 ```
 
+> As you can see, there is an extra command for windows users. This is to open an Ubuntu shell, since the following command can only be run in a linux environment.
+
 This will connect your terminal with the VM terminal. From here you can run artisan commands as you would normally.
 
-```bash
+```sh
 php artisan <xyz>
 ```
 
 If you tried running artisan commands outside of this shell, some of them might work, but all commands requiring the database will fail.
 
-Remember, you will have to run this command every time you open a new terminal window where you want to run artisan commands.
+Remember, you will have to run this command every time you open a new terminal window.
 
 ### Finalize setup
 
+With a terminal still in the root directory of the project:
+
 Enter sail shell:
 
-```bash
+```sh
+wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail shell
 ```
 
 Fetch node modules:
 
-```bash
+```sh
 npm install
 ```
 
 Generate the database:
 
-```bash
+```sh
 
 php artisan migrate:fresh
 ```
 
 Seed the database with test/production data:
 
-```bash
+```sh
 
 php artisan db:seed
 ```
@@ -103,19 +218,21 @@ Like with XAMPP or any other managed webserver, docker has to be active with the
 
 ## Rebuild container
 
-If the server configuration changes, you will have to rebuild the container. This can be done by running the following series of commands:
+If the server configuration changes, you will have to rebuild the container. This can be done by running the following series of commands. There are some commands only for windows users.
+
+While these commands are in general preferred, I've seen some unpredictable behavior on windows clients. If this command doesn't work, use the "delete"-button in the Docker desktop GUI.
 
 Take the containers down:
 
-```bash
+```sh
+wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail down -v
 ```
 
-Always leave a couple of seconds between commands to let the containers shut down properly.
-Even when it has confirmed shutdown and cleanup, sometimes this being fast leads to issues.
-Rebuild the containers:
+Always leave a couple of seconds between commands to let the containers shut down properly. Even when it has confirmed shutdown and cleanup, sometimes this being fast leads to issues. Rebuild the containers:
 
-```bash
+```sh
+wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail up -d
 ```
 

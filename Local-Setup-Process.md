@@ -159,7 +159,7 @@ To finish the setup process, you'll have to run a few commands fetch/build the l
 Since the project is running in a docker container, you cannot simply run the artisan command in your own terminal, since that terminal interacts with your machine and not the VM. To access the VM terminal run the following command:
 
 ```sh
-wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
+wsl # Only execute this command if your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail shell
 ```
 
@@ -182,7 +182,7 @@ With a terminal still in the root directory of the project:
 Enter sail shell:
 
 ```sh
-wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
+wsl # Only execute this command if your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail shell
 ```
 
@@ -221,14 +221,14 @@ While these commands are in general preferred, I've seen some unpredictable beha
 Take the containers down:
 
 ```sh
-wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
+wsl # Only execute this command if your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail down -v
 ```
 
 Always leave a couple of seconds between commands to let the containers shut down properly. Even when it has confirmed shutdown and cleanup, sometimes this being fast leads to issues. Rebuild the containers:
 
 ```sh
-wsl # Only execute this command your OS is windows and if you are not currently in an Ubuntu shell.
+wsl # Only execute this command if your OS is windows and if you are not currently in an Ubuntu shell.
 ./vendor/bin/sail up -d
 ```
 

@@ -84,10 +84,6 @@ Follow the provided steps.
 
 Your Docker version is now successfully downgraded, go to step "Test Docker"
 
-**IMPORTANT:**
-
-Once docker is installed, DO NOT UPDATE. When the app opens, immediately go to "Settings > Software updates" and turn off "Always download updates". The newest version at the time of writing has a fatal bug.
-
 ### MacOS, Linux:
 
 - [MacOS & Linux installers](https://www.docker.com/products/docker-desktop/) (latest version)
@@ -95,6 +91,8 @@ Once docker is installed, DO NOT UPDATE. When the app opens, immediately go to "
 Choose the correct image for your device. Open the installer and follow the instructions.
 
 ### Test Docker
+
+> (Windows Only) Once docker is installed, DO NOT UPDATE. When the app opens, immediately go to "Settings > Software updates" and turn off "Always download updates". The newest version at the time of writing has a fatal bug.
 
 To test if you have successfully installed Docker, open a terminal and run the following command:
 

@@ -102,7 +102,7 @@ docker
 
 If you see something along the lines of "this is how you use the command" and not "command not found", you've installed docker successfully.
 
-For future reference: Docker gives ever gives you an error among the lines of
+As luck would have it, WSL also isn't particularly stable this version. If Docker ever gives you the following error, complete the given steps. You don't have to do anything otherwise.
 
 ```txt
 terminating WSL distro "docker-desktop": running WSL command wsl.exe 

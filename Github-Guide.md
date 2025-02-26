@@ -45,7 +45,7 @@ git config --global user.email "youremailhere@example.com"
 
 Replace the name and email with your own.
 
-Your name will be displayed on your commits, and your email is used to associate your commits with your Github account. Make sure to use your real surname here, as this will be displayed on your commits. Also make sure to use the email address associated with your Github account, this will not work otherwise.
+Your name will be displayed on your commits, and your email is used to associate your commits with your Github account. Make sure to use your real first name here, as this will be displayed on your commits. Also make sure to use the email address associated with your Github account, this will not work otherwise.
 
 Next time you use a git command which requires authentication, Github will prompt you to log in. Follow these instructions.
 
@@ -101,7 +101,7 @@ You need to be in this branch because this is where you will create your own bra
 Always create a new branch from `development` for any feature or bug fix:
 
 ```sh
-git checkout -b <surname>-<feature name>  # Create and switch to a new feature branch
+git checkout -b <first name>-<feature name>  # Create and switch to a new feature branch
 ```
 
 This isolates your changes from the main development branch, making it easier to manage code updates and avoid conflicts.

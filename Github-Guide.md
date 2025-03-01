@@ -226,27 +226,27 @@ Press the "New pull request"-button in the top-right corner.
 
 Now you need to choose which branch to merge into which branch. "base" is the branch which will be merged into. First, we Development into your feature branch, so you can test any changes and solve merge conflicts.
 
-SS/1
+<img width="436" alt="ss1" src="https://github.com/user-attachments/assets/c747ab4f-b4cd-4729-bb91-5c5481c8ee5d" />
 
 > In the picture, the base branch is called "cookies" because I forgot to edit in a real feature branch name. In practice it would look more like "base: Julien/initial_database_migrations"
 
 Once you've selected your base and reference, github will check if it can automatically merge or not. If it knows how it'll say "able to merge", and you can proceed by pressing the "create pull request"-button. If there are any merge conflicts, you should be able to fix them either now or further along the road. Below, a picture of how this should look when a merge is automatically possible:
 
-SS/2
+<img width="1690" alt="ss2" src="https://github.com/user-attachments/assets/488fe0c0-c140-497e-804b-2fd290efbff9" />
 
 You will now move over to a new page. Here you are asked to provide a description of the merge, assign yourself to the pull request and finally press the button "create pull request"
 
-SS/3
+<img width="1675" alt="ss3" src="https://github.com/user-attachments/assets/e7298086-0d2c-47cd-8a11-a407971cf107" />
 
 You'll once again be moved to another page, Github will once again check for conflicts and let you know if a merge is possible. If it is, it should look something like the following picture. Press the merge button.
 
-SS/4
+<img width="1350" alt="ss4" src="https://github.com/user-attachments/assets/0b630456-4dff-4801-a43f-41761e122221" />
 
 If not, you can't merge until all merge conflicts are resolved. If your merge fails for another reason, e.g. because you tried to overwrite a protected file/branch, you will need to mark the pull request as "closed", resolve the issue and create a new PR.
 
 Once you merged the branches, your PR will look like this:
 
-SS/5
+<img width="1349" alt="ss5" src="https://github.com/user-attachments/assets/574f267f-dd75-486b-9c63-4268b6555ae1" />
 
 Now you can test if your feature will work on the latest development version. Don't press "Delete branch", obviously.
 
@@ -254,11 +254,11 @@ Once you've fixed all potential issues, commited and pushed them to your feature
 
 Once a Dev-feature merge runs first time without issues, you can now merge your feature branch into the Development branch. So that would be a PR merge with base: Development and compare: feature branch. 
 
-SS/6
+<img width="182" alt="ss6" src="https://github.com/user-attachments/assets/ea0c0f67-6b61-48dc-b71d-7d1eb85eecc0" />
 
 Follow the exact same PR steps as previously described. This time, no merge conflicts or issues should occur, since you tested for this in your own branch, away from Development. Once the merge is done, and you are finished developing your feature, you can remove your feature branch by pressing the "delete branch"-button in the PR.
 
-SS/7
+<img width="1352" alt="ss7" src="https://github.com/user-attachments/assets/c5d9b25c-e6f0-4e7d-8f8b-e48687b80d06" />
 
 In theory you shouldn't be able to do anything wrong with the delete button. If you accidentaly press delete when targeting Development branch, you should be denied. If you press delete on your feature branch, all changes should be merged so if you'd ever need to work on them again you could just create a new branch.
 

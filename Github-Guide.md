@@ -73,140 +73,201 @@ If this command doesn't error and gives you the current repository status, you'v
 
 The `git status` command can be used to see the current status of the branch you are working on, and is the most basic tool to see what's going on in your repository. You might not understand everything you have just read, but it's worth remembering the command.
 
-## Procedure
+## Our setup
 
-### 1) Overview
+## How to work on a feature
 
-In this guide, we'll cover how to use Git in a team environment where everyone works off the `development` branch and creates feature branches for individual tasks. The key commands we'll focus on are:
+When working on a new feature, you always create a branch from Development. This way, you can work on your feature without affecting the main branch. Once you are done, you can merge your branch back into Development to get your changes distributed.
 
-- `commit`
-- `push`
-- `pull`
-- `checkout`
-- `branch`
-
-### 2) Ensure You Have the Latest Code
-
-By default, git will place you in the `main` branch, but since you are not allowed to push to this branch for integrity reasons, you'll have to switch. Ensure you are on the `development` branch and up to date:
+First, make sure you are on the Development branch. There are a few ways of doing this:
 
 ```sh
-git checkout development  # Switch to the development branch
-git pull origin development  # Fetch and merge the latest changes from the remote repository
+git status # This will show you the current branch and other info such as staging status.
+# or
+git branch # Will show you all branches and will mark your current branch with a star.
 ```
 
-You need to be in this branch because this is where you will create your own branch with the feature you're working on.
-
-### 3) Create a Feature Branch
-
-Always create a new branch from `development` for any feature or bug fix:
+If you are already on Development, you don't have to do anything. If you are not, you can switch to the Development branch like so:
 
 ```sh
-git checkout -b <first name>-<feature name>  # Create and switch to a new feature branch
+git checkout Development
 ```
 
-This isolates your changes from the main development branch, making it easier to manage code updates and avoid conflicts.
+This command is case-sensitive. Make sure to pay attention to the capitalization.
 
-> Never, under any circumstance, work directly in the development branch. This leads to a lot of problems. Any time you work on a new feature, make a feature branch.
-
-Make sure to replace `<name>_<feature name>`:
-
-- **<name>**: your first name.
-- **<feature name>**: the name of the feature you're using this branch for.
-
-E.g.: `gilles_manager-UI`
-
-### 4) Work on Your Changes
-
-Make modifications to the code and stage them:
+If the checkout command aborts because you have stages which aren't commited, you can get around this with the following command:
 
 ```sh
-git add <file1> <file2> ...  # Stage specific files for commit
+git stash
 ```
 
-Once changes are staged, commit them with a descriptive message:
+This command will remove your staged changes and save them for if you'd like to use them later. You can get them back with `git stash pop`.
+
+Once you are on this branch, make sure you have the latest changes from the Github repository:
 
 ```sh
-git commit -m "Descriptive commit message"  # Save changes locally with a meaningful message, no emoji's >:(
+git pull
 ```
 
-This saves your changes locally, allowing you to track progress before pushing to the remote repository.
+This will either download the changes from the repository or tell you that you are already up to date.
 
-Be sure to keep your commits to only one thing at a time, so that other people are able to check your work if required. Don't work on 9 features for one day, complete only two of them, put them all in one commit at the end of the day and push them to the branch. Every substantial isolated change gets its own commit.
-
-### 5) Push Your Changes
-
-Push your feature branch to the remote repository:
+Now you can create a new branch for your feature. It's important you always create this branch when you are currently situated on the latest commit of the Development branch, since branching is based on where you are currently located.
 
 ```sh
-git push origin feature-branch-name  # Upload your changes to the remote repository
+git checkout -b first_name/feature_name 
 ```
 
-This makes your branch available to other team members and allows for collaboration.
+A branch will be named starting with the first name of the person the branch belongs to, followed by the name of the feature: E.g.: "Julien/initial_database_migrations"
 
-### 6) Open a Pull Request (PR) (If Necessary)
-
-Only required in certain cases. You can skip this section until required.
-
-- Go to GitHub.
-- Navigate to the repository.
-- Open a pull request from `feature-branch-name` into `development`.
-- Request a review from your team.
-
-A pull request allows your team to review your code, suggest improvements, and approve changes before merging into the main branch.
-
-### 7) Sync Your Branch with Development (If Necessary)
-
-If new commits are added to `development` while you are working, you must sync your branch:
+You can now work on your feature. Once you are ready to make a commit, you can add your changes to the staging area like so:
 
 ```sh
-git checkout development  # Switch to the development branch
-git pull origin development  # Fetch and merge the latest changes
-git checkout feature-branch-name  # Switch back to your feature branch
-git merge development  # Merge the latest development changes into your feature branch
+git add . # This will add all changes to the staging area.
+# or
+git add ./file1.txt /database/migrations/file2.php # This will add only file1 and file2 to the staging area.
 ```
 
-Alternatively, you can use rebase to keep a cleaner commit history:
+When adding all files, make sure you don't accidentally add files which were changed but aren't meant to be added to this commit. You can check what files are staged using:
 
 ```sh
-git rebase development  # Reapply your changes on top of the latest development branch
+git status
 ```
 
-If conflicts arise, resolve them manually, commit the resolution, and continue with development.
-
-### 8. Merge and Delete Feature Branch
-
-Once you have merged into `development`:
-
-- Delete the branch locally:
-  ```sh
-  git branch -d feature-branch-name  # Remove the branch from your local system
-  ```
-- Delete the branch remotely:
-  ```sh
-  git push origin --delete feature-branch-name  # Remove the branch from the remote repository
-  ```
-
-This keeps the repository clean and prevents unnecessary branches from accumulating.
-
-### 9) Keep Your Local Development Branch Updated
-
-Regularly pull the latest changes from `development` to stay up to date:
+If there are changes staged which you don't want to commit, you can unstage them like so:
 
 ```sh
-git checkout development  # Switch to the development branch
-git pull origin development  # Fetch and merge the latest updates
+git restore --staged ./file1
 ```
 
-Keeping your local development branch updated ensures that you are working with the latest version of the codebase, reducing conflicts when merging changes.
+Check if the operation was successful with `git status`.
 
-## Additional Notes
+Once you are happy with the changes you've staged, you can commit them like so:
 
-- Always ensure `development` is up to date before creating a new branch.
-- Use meaningful commit messages to help track changes.
-- Sync your feature branch with `development` if the base branch has changed significantly.
-- Delete old branches to keep the repository clean.
+```sh
+git commit -m "Meaningful commit message"
+```
 
-Following this workflow ensures smooth collaboration and minimizes merge conflicts.
+Keep commits small, managable and isolated. Don't just put 3 days of work which you spent on 6 seperate features in one single commit and push it. Make sure to save all meaningful changes as a single commit, and develop seperate features on seperate branches. This approach requires a bit of discipline but has many advantages and is great for rectifying screw-ups.
 
+Since commit messages are public and will be used to communicate, check and reference pieces of code, we should take care to keep a certain standard, as with all team communication:
 
+### ✅ Do’s
 
+Write clear, concise messages.
+
+- E.g.: (#123) Fix login bug preventing user authentication.
+
+Keep messages short but informative.
+
+- Ideally under 50 characters for the summary.
+
+Reference issue/pull request numbers when applicable. (Reminder: issue numbers is how we track storypoints and pull requests is how we make merges)
+
+- E.g.: (#123) Fix bug in checkout process
+
+Use English, no Dutch or any other language.
+
+- E.g.: (#123) Fix bug in checkout process
+
+### ❌ Don'ts
+
+Use vague messages
+
+- E.g.: Fixed stuff.
+
+Describe only what changed without context in the form of descriptions or issue/PR numbers.
+
+- E.g.: Updated that caching logic.
+
+#
+
+Next, in case you've made an error in your commit message, you can amend it like so:
+
+```sh
+git commit --amend -m "Fixed commit message"
+```
+This command will change the commit message of the last commit.
+
+In case you forgot a file in the last commit, you can amend it like so:
+
+```sh
+git add ./forgotten_file1
+git commit --amend --no-edit
+```
+
+This will add the forgotten file to the last commit without changing the message.
+
+Amend commands only work if you haven't pushed your changes to Github yet.
+
+Once you want to push to Github, there is a special command you need to use for the first push specifically. You need to set the upstream repository. At the moment this branch doesn't know it's related to the Github repository.
+
+```sh
+git push -u origin branch_name # Replace branch_name with your current branch
+```
+
+After running this command once, you can run push like normal
+
+```sh
+git push
+```
+
+When your feature is ready to be merged, there is a special procedure in place to make sure the merge isn't going to break the entire codebase.
+
+First, we merge the latest version of the Development branch with your own branch. When this is done you need to test your entire feature and any applicable parts of the software such as migrations, db seeds, etc. This is because it could be that when you branched from Development, a conflict wasn't there, but now there is. E.g.: if someone created a table named "jobs" and pushed this to migrations. Let's say your feature also creates a table named "jobs". Now we have a conflict. This is why we check first.
+
+After you've commited all your changes and pushed them to the github, return to the Development branch and fetch the latest changes.
+
+```sh
+git checkout Development
+git pull
+```
+
+Now we need to merge Development into your feature branch. This can be done [here](https://github.com/GillesVanPellicom/PE2-laravel/pulls)
+
+Press the "New pull request"-button in the top-right corner.
+
+Now you need to choose which branch to merge into which branch. "base" is the branch which will be merged into. First, we Development into your feature branch, so you can test any changes and solve merge conflicts.
+
+SS/1
+
+> In the picture, the base branch is called "cookies" because I forgot to edit in a real feature branch name. In practice it would look more like "base: Julien/initial_database_migrations"
+
+Once you've selected your base and reference, github will check if it can automatically merge or not. If it knows how it'll say "able to merge", and you can proceed by pressing the "create pull request"-button. If there are any merge conflicts, you should be able to fix them either now or further along the road. Below, a picture of how this should look when a merge is automatically possible:
+
+SS/2
+
+You will now move over to a new page. Here you are asked to provide a description of the merge, assign yourself to the pull request and finally press the button "create pull request"
+
+SS/3
+
+You'll once again be moved to another page, Github will once again check for conflicts and let you know if a merge is possible. If it is, it should look something like the following picture. Press the merge button.
+
+SS/4
+
+If not, you can't merge until all merge conflicts are resolved. If your merge fails for another reason, e.g. because you tried to overwrite a protected file/branch, you will need to mark the pull request as "closed", resolve the issue and create a new PR.
+
+Once you merged the branches, your PR will look like this:
+
+SS/5
+
+Now you can test if your feature will work on the latest development version. Don't press "Delete branch", obviously.
+
+Once you've fixed all potential issues, commited and pushed them to your feature branch, you can now redo the entire "pull Development into feature branch"-procedure in case any bugs snuck in the code in the time when you were fixing conflicts. 
+
+Once a Dev-feature merge runs first time without issues, you can now merge your feature branch into the Development branch. So that would be a PR merge with base: Development and compare: feature branch. 
+
+SS/6
+
+Follow the exact same PR steps as previously described. This time, no merge conflicts or issues should occur, since you tested for this in your own branch, away from Development. Once the merge is done, and you are finished developing your feature, you can remove your feature branch by pressing the "delete branch"-button in the PR.
+
+SS/7
+
+In theory you shouldn't be able to do anything wrong with the delete button. If you accidentaly press delete when targeting Development branch, you should be denied. If you press delete on your feature branch, all changes should be merged so if you'd ever need to work on them again you could just create a new branch.
+
+## Github rules
+
+- [main branch ruleset](https://github.com/GillesVanPellicom/PE2-laravel/rules/3811725?ref=refs%2Fheads%2Fmain)
+
+- [Development branch ruleset](https://github.com/GillesVanPellicom/PE2-laravel/rules/3898822?ref=refs%2Fheads%2FDevelopment)
+
+- [all branches (default) ruleset](https://github.com/GillesVanPellicom/PE2-laravel/rules/3851280?ref=refs%2Fheads%2Fmain)

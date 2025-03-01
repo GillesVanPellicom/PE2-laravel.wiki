@@ -18,12 +18,12 @@ If you notice outdated or incorrect information on a page that isn’t yours, di
 
 ### General Guides
 
-- [Sprint Tracking](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Sprint-Tracking)
-- [Local Setup Process](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process)
-- [Github Guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Github-Guide)
+- [Sprint Tracking](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Sprint-Tracking)
+- [Local Setup Process](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process)
+- [GitHub Guide](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/GitHub-Guide)
 
 ### Coding Documentation
 
-- [Permission System](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Permission-System)
-- [Console I/O](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Console-I%E2%B3%86O)
+- [Permission System](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Permission-System)
+- [Console I/O](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Console-I%E2%B3%86O)
 

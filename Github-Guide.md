@@ -1,10 +1,10 @@
-This guide will start by covering the basics of github required for this project. If you are already familiar with git, you can skip this section and move on to the procedure section.
+This guide will start by covering the basics of GitHub required for this project. If you are already familiar with git, you can skip this section and move on to the procedure section.
 
 ## Understanding Git: The Basics
 
 ### The most important thing
 
-While git and github are extremely handy tools for collaboration, you can also make a lot of mistakes. When you make a mistake in github, you don't just shoot yourself in the foot, you shoot your entire leg off and give the entire team a concussion because of the blast wave. Never simply copy paste commands from the internet not knowing what it does thinking "Well I sure do hope this fixes my issue.". Ask people if you're unsure.
+While git and GitHub are extremely handy tools for collaboration, you can also make a lot of mistakes. When you make a mistake in GitHub, you don't just shoot yourself in the foot, you shoot your entire leg off and give the entire team a concussion because of the blast wave. Never simply copy and paste commands from the internet not knowing what it does thinking "Well I sure do hope this fixes my issue.". Ask people if you're unsure.
 
 ### What is git?
 
@@ -25,18 +25,18 @@ To illustrate further, here are two video options. If you're not well versed in 
 
 - **The short videos**: Two videos when combined are about 11 minutes long. Don't pay attention to commands, our workflow is different. Focus on the concepts explained. [Video 1](https://www.youtube.com/watch?v=hwP7WQkmECE), [Video 2](https://www.youtube.com/watch?v=RzYJvSnzlMk). The commands are explained later in this guide.
 
-- **The big "I want to become a github master" video**: 1 hour long. For if you *really* want to be an asset to the team. [Long video](https://www.youtube.com/watch?v=8JJ101D3knE).
+- **The big "I want to become a GitHub master" video**: 1 hour long. For if you *really* want to be an asset to the team. [Long video](https://www.youtube.com/watch?v=8JJ101D3knE).
 
 ## 1) Git setup
 
-> If you followed the [Local Setup Guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process), you can skip the setup and move on to procedure.
+> If you followed the [Local Setup Guide](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process), you can skip the setup and move on to procedure.
 
 
 Git is the version control system we will be using for this project. If you don't have git installed on your machine, you can download it [here](https://git-scm.com/downloads).
 
-The distinction between git and Github is important. Git is the actual VCS, while github is a platform that hosts git repositories online, allowing for collaboration. You can use git locally without Github, but you can't use Github without git.
+The distinction between git and GitHub is important. Git is the actual VCS, while GitHub is a platform that hosts git repositories online, allowing for collaboration. You can use git locally without GitHub, but you can't use GitHub without git.
 
-In order to be able to interact with our Github repository, you'll need to be logged in with your Github account on git. To get this started, input the following commands:
+In order to be able to interact with our GitHub repository, you'll need to be logged in with your GitHub account on git. To get this started, input the following commands:
 
 ```sh
 git config --global user.name "Your name here"
@@ -45,11 +45,11 @@ git config --global user.email "youremailhere@example.com"
 
 Replace the name and email with your own.
 
-Your name will be displayed on your commits, and your email is used to associate your commits with your Github account. Make sure to use your real first name here, as this will be displayed on your commits. Also make sure to use the email address associated with your Github account, this will not work otherwise.
+Your name will be displayed on your commits, and your email is used to associate your commits with your GitHub account. Make sure to use your real first name here, as this will be displayed on your commits. Also make sure to use the email address associated with your GitHub account, this will not work otherwise.
 
-Next time you use a git command which requires authentication, Github will prompt you to log in. Follow these instructions.
+Next time you use a git command which requires authentication, GitHub will prompt you to log in. Follow these instructions.
 
-For security, Github has disabled password-based authentication. You'll have to generate a [Personal Access Token (PAT)](https://github.com/settings/tokens) to authenticate. Don't do this now, do this when asked.
+For security, GitHub has disabled password-based authentication. You'll have to generate a [Personal Access Token (PAT)](https://GitHub.com/settings/tokens) to authenticate. Don't do this now, do this when asked.
 
 ## 2) Cloning the repository
 
@@ -58,10 +58,10 @@ Now we will make a local copy of the repository on your machine. This is called 
 Navigate to the directory where you want to store the project and run the following command:
 
 ```sh
-git clone https://github.com/GillesVanPellicom/PE2-laravel/
+git clone https://GitHub.com/GillesVanPellicom/PE2-laravel/
 ```
 
-If you are reading this step and didn't skip to step the procedure, you probably didn't follow the [Local Setup Guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process), and have chosen to use your own solution to run the project. Before continuing, make sure you get your instance of the project running, since otherwise there is a chance you'll lose work by having to do trial-and-error.
+If you are reading this step and didn't skip to step the procedure, you probably didn't follow the [Local Setup Guide](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process), and have chosen to use your own solution to run the project. Before continuing, make sure you get your instance of the project running, since otherwise there is a chance you'll lose work by having to do trial-and-error.
 
 Git should recognise this as a local repository and initialize local version control. You can test this like so:
 
@@ -101,7 +101,7 @@ git stash
 
 This command will remove your staged changes and save them for if you'd like to use them later. You can get them back with `git stash pop`.
 
-Once you are on this branch, make sure you have the latest changes from the Github repository:
+Once you are on this branch, make sure you have the latest changes from the GitHub repository:
 
 ```sh
 git pull
@@ -145,7 +145,7 @@ Once you are happy with the changes you've staged, you can commit them like so:
 git commit -m "Meaningful commit message"
 ```
 
-Keep commits small, managable and isolated. Don't just put 3 days of work which you spent on 6 seperate features in one single commit and push it. Make sure to save all meaningful changes as a single commit, and develop seperate features on seperate branches. This approach requires a bit of discipline but has many advantages and is great for rectifying screw-ups.
+Keep commits small, manageable and isolated. Don't just put 3 days of work which you spent on 6 separate features in one single commit and push it. Make sure to save all meaningful changes as a single commit, and develop separate features on separate branches. This approach requires a bit of discipline but has many advantages and is great for rectifying screw-ups.
 
 Since commit messages are public and will be used to communicate, check and reference pieces of code, we should take care to keep a certain standard, as with all team communication:
 
@@ -159,7 +159,7 @@ Keep messages short but informative.
 
 - Ideally under 50 characters for the summary.
 
-Reference issue/pull request numbers when applicable. (Reminder: issue numbers is how we track storypoints and pull requests is how we make merges)
+Reference issue/pull request numbers when applicable. (Reminder: issue numbers is how we track story points and pull requests is how we make merges)
 
 - E.g.: (#123) Fix bug in checkout process
 
@@ -184,6 +184,7 @@ Next, in case you've made an error in your commit message, you can amend it like
 ```sh
 git commit --amend -m "Fixed commit message"
 ```
+
 This command will change the commit message of the last commit.
 
 In case you forgot a file in the last commit, you can amend it like so:
@@ -195,9 +196,9 @@ git commit --amend --no-edit
 
 This will add the forgotten file to the last commit without changing the message.
 
-Amend commands only work if you haven't pushed your changes to Github yet.
+Amend commands only work if you haven't pushed your changes to GitHub yet.
 
-Once you want to push to Github, there is a special command you need to use for the first push specifically. You need to set the upstream repository. At the moment this branch doesn't know it's related to the Github repository.
+Once you want to push to GitHub, there is a special command you need to use for the first push specifically. You need to set the upstream repository. At the moment this branch doesn't know it's related to the GitHub repository.
 
 ```sh
 git push -u origin branch_name # Replace branch_name with your current branch
@@ -213,59 +214,70 @@ When your feature is ready to be merged, there is a special procedure in place t
 
 First, we merge the latest version of the Development branch with your own branch. When this is done you need to test your entire feature and any applicable parts of the software such as migrations, db seeds, etc. This is because it could be that when you branched from Development, a conflict wasn't there, but now there is. E.g.: if someone created a table named "jobs" and pushed this to migrations. Let's say your feature also creates a table named "jobs". Now we have a conflict. This is why we check first.
 
-After you've commited all your changes and pushed them to the github, return to the Development branch and fetch the latest changes.
+After you've commited all your changes and pushed them to the GitHub, return to the Development branch and fetch the latest changes.
 
 ```sh
 git checkout Development
 git pull
 ```
 
-Now we need to merge Development into your feature branch. This can be done [here](https://github.com/GillesVanPellicom/PE2-laravel/pulls).
+Now we need to merge Development into your feature branch. This can be done [here](https://GitHub.com/GillesVanPellicom/PE2-laravel/pulls).
+
+> For advanced users: we do not merge/rebase in CLI. Always use pull requests. Squashing is disable all together.
 
 Press the "New pull request"-button in the top-right corner.
 
 Now you need to choose which branch to merge into which branch. "base" is the branch which will be merged into. First, we Development into your feature branch, so you can test any changes and solve merge conflicts.
 
-<img width="436" alt="ss1" src="https://github.com/user-attachments/assets/c747ab4f-b4cd-4729-bb91-5c5481c8ee5d" />
+<img width="436" alt="ss1" src="https://GitHub.com/user-attachments/assets/c747ab4f-b4cd-4729-bb91-5c5481c8ee5d" />
 
-> In the picture, the base branch is called "cookies" because I forgot to edit in a real feature branch name. In practice it would look more like "base: Julien/initial_database_migrations"
+> In the picture, the base branch is called "cookies" because I forgot to edit in a real feature branch name. In practice, it would look more like "base: Julien/initial_database_migrations"
 
-Once you've selected your base and reference, github will check if it can automatically merge or not. If it knows how it'll say "able to merge", and you can proceed by pressing the "create pull request"-button. If there are any merge conflicts, you should be able to fix them either now or further along the road. Below, a picture of how this should look when a merge is automatically possible:
+Once you've selected your base and reference, GitHub will check if it can automatically merge or not. If it knows how it'll say "able to merge", and you can proceed by pressing the "create pull request"-button. If there are any merge conflicts, you should be able to fix them either now or further along the road. Below, a picture of how this should look when a merge is automatically possible:
 
-<img width="1690" alt="ss2" src="https://github.com/user-attachments/assets/488fe0c0-c140-497e-804b-2fd290efbff9" />
+<img width="1690" alt="ss2" src="https://GitHub.com/user-attachments/assets/488fe0c0-c140-497e-804b-2fd290efbff9" />
 
 You will now move over to a new page. Here you are asked to provide a description of the merge, assign yourself to the pull request and finally press the button "create pull request"
 
-<img width="1675" alt="ss3" src="https://github.com/user-attachments/assets/e7298086-0d2c-47cd-8a11-a407971cf107" />
+<img width="1675" alt="ss3" src="https://GitHub.com/user-attachments/assets/e7298086-0d2c-47cd-8a11-a407971cf107" />
 
-You'll once again be moved to another page, Github will once again check for conflicts and let you know if a merge is possible. If it is, it should look something like the following picture. Press the merge button.
+You'll once again be moved to another page, GitHub will once again check for conflicts and let you know if a merge is possible. If it is, it should look something like the following picture. Press the merge button.
 
-<img width="1350" alt="ss4" src="https://github.com/user-attachments/assets/0b630456-4dff-4801-a43f-41761e122221" />
+<img width="1350" alt="ss4" src="https://GitHub.com/user-attachments/assets/0b630456-4dff-4801-a43f-41761e122221" />
 
 If not, you can't merge until all merge conflicts are resolved. If your merge fails for another reason, e.g. because you tried to overwrite a protected file/branch, you will need to mark the pull request as "closed", resolve the issue and create a new PR.
 
 Once you merged the branches, your PR will look like this:
 
-<img width="1349" alt="ss5" src="https://github.com/user-attachments/assets/574f267f-dd75-486b-9c63-4268b6555ae1" />
+<img width="1349" alt="ss5" src="https://GitHub.com/user-attachments/assets/574f267f-dd75-486b-9c63-4268b6555ae1" />
 
 Now you can test if your feature will work on the latest development version. Don't press "Delete branch", obviously.
 
-Once you've fixed all potential issues, commited and pushed them to your feature branch, you can now redo the entire "pull Development into feature branch"-procedure in case any bugs snuck in the code in the time when you were fixing conflicts. 
+Once you've fixed all potential issues, commited and pushed them to your feature branch, you can now redo the entire "pull Development into feature branch"-procedure in case any bugs snack in the code in the time when you were fixing conflicts.
 
-Once a Dev-feature merge runs first time without issues, you can now merge your feature branch into the Development branch. So that would be a PR merge with base: Development and compare: feature branch. 
+Once a Dev-feature merge runs first time without issues, you can now merge your feature branch into the Development branch. So that would be a PR merge with base: Development and compare: feature branch.
 
-<img width="182" alt="ss6" src="https://github.com/user-attachments/assets/ea0c0f67-6b61-48dc-b71d-7d1eb85eecc0" />
+<img width="182" alt="ss6" src="https://GitHub.com/user-attachments/assets/ea0c0f67-6b61-48dc-b71d-7d1eb85eecc0" />
 
 Follow the exact same PR steps as previously described. This time, no merge conflicts or issues should occur, since you tested for this in your own branch, away from Development. Once the merge is done, and you are finished developing your feature, you can remove your feature branch by pressing the "delete branch"-button in the PR.
 
-<img width="1352" alt="ss7" src="https://github.com/user-attachments/assets/c5d9b25c-e6f0-4e7d-8f8b-e48687b80d06" />
+<img width="1352" alt="ss7" src="https://GitHub.com/user-attachments/assets/c5d9b25c-e6f0-4e7d-8f8b-e48687b80d06" />
 
-In theory you shouldn't be able to do anything wrong with the delete button. If you accidentaly press delete when targeting Development branch, you should be denied. If you press delete on your feature branch, all changes should be merged so if you'd ever need to work on them again you could just create a new branch.
+In theory, you shouldn't be able to do anything wrong with the delete button. If you accidentally press delete when targeting Development branch, you should be denied. If you press delete on your feature branch, all changes should be merged so if you'd ever need to work on them again you could just create a new branch.
 
-## Github rules
+## GitHub rules
 
-- [main branch ruleset](https://github.com/GillesVanPellicom/PE2-laravel/rules/3811725?ref=refs%2Fheads%2Fmain)
+### Branch rulesets:
 
-- [Development branch ruleset](https://github.com/GillesVanPellicom/PE2-laravel/rules/3898822?ref=refs%2Fheads%2FDevelopment)
+- [main branch ruleset](https://GitHub.com/GillesVanPellicom/PE2-laravel/rules/3811725?ref=refs%2Fheads%2Fmain)
 
-- [all branches (default) ruleset](https://github.com/GillesVanPellicom/PE2-laravel/rules/3851280?ref=refs%2Fheads%2Fmain)
+- [Development branch ruleset](https://GitHub.com/GillesVanPellicom/PE2-laravel/rules/3898822?ref=refs%2Fheads%2FDevelopment)
+
+- [all branches (default) ruleset](https://GitHub.com/GillesVanPellicom/PE2-laravel/rules/3851280?ref=refs%2Fheads%2Fmain)
+
+### Branch merge methods:
+
+- **Merge:** preferred method.
+- **Rebase:** enabled, use cautiously.
+- **Squash:** disabled.
+  

@@ -4,7 +4,7 @@ I'm aware that this may seem like a lot just to set up the project, but it's sti
 
 ### ⚠️ NOTICE
 
-> There is currently a fatal bug in the newest version of docker desktop on windows only, preventing this procedure from working. Workarround steps are provided, but the instructions have now become much less clear. Pay close attention to which steps you are told to follow and which ones to skip.
+> There is currently a fatal bug in the newest version of docker desktop on windows only, preventing this procedure from working. Workaround steps are provided, but the instructions have now become much less clear. Pay close attention to which steps you are told to follow and which ones to skip.
 
 With the preamble out of the way, here's a step-by-step guide on how to set up a local development environment for our project using Docker.
 
@@ -66,7 +66,7 @@ Follow the provided instructions to set up the Ubuntu VM.
 
 ## 1) Install Docker
 
-Pay close attention to which steps you are supposed to follow and which ones aren't meant for you. Go either to the "Windows" or "MacOS, Linux" sections, based on your OS.
+Pay close attention to which steps you are supposed to follow and which ones aren't meant for you. Go either to the "Windows" or "macOS, Linux" sections, based on your OS.
 
 ### Windows:
 
@@ -121,12 +121,12 @@ Start Docker up again.
 
 ## 2) Clone the repository
 
-For this step, I'm assuming you already have [git](https://git-scm.com/downloads) installed and that you are already logged in to Github on git. If not, complete [step 1 and 2 from this guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Github-Guide) first.
+For this step, I'm assuming you already have [git](https://git-scm.com/downloads) installed and that you are already logged in to GitHub on git. If not, complete [step 1 and 2 from this guide](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/GitHub-Guide) first.
 
 Navigate to the directory where you want to store the project and run the following command:
 
 ```sh
-git clone https://github.com/GillesVanPellicom/PE2-laravel/
+git clone https://GitHub.com/GillesVanPellicom/PE2-laravel/
 ```
 
 git will now download the project and initialize local version control.
@@ -163,7 +163,7 @@ wsl # Only execute this command if your OS is windows and if you are not current
 ./vendor/bin/sail shell
 ```
 
-> As you can see, there is an extra command for windows users. This is to open an Ubuntu shell, since the following command can only be run in a linux environment.
+> As you can see, there is an extra command for Windows users. This is to open an Ubuntu shell, since the following command can only be run in a linux environment.
 
 This will connect your terminal with the VM terminal. From here you can run artisan commands as you would normally.
 
@@ -214,7 +214,7 @@ Like with XAMPP or any other managed webserver, docker has to be active with the
 
 ## Rebuild container
 
-If the server configuration changes, you will have to rebuild the container. This can be done by running the following series of commands. There are some commands only for windows users.
+If the server configuration changes, you will have to rebuild the container. This can be done by running the following series of commands. There are some commands only for Windows users.
 
 While these commands are in general preferred, I've seen some unpredictable behavior on windows clients. If this command doesn't work, use the "delete"-button in the Docker desktop GUI.
 
@@ -232,7 +232,7 @@ wsl # Only execute this command if your OS is windows and if you are not current
 ./vendor/bin/sail up -d
 ```
 
-This only rebuilds/updates the development containers, not the project itself. No production code will be affected and you won't have to do any of the setup commands again.
+This only rebuilds/updates the development containers, not the project itself. No production code will be affected, and you won't have to do any of the setup commands again.
 
 
 

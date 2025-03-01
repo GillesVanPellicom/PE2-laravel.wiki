@@ -10,11 +10,11 @@ Below you can find a pro/con analysis of both options, accompanied by a TL;DR fo
 
 ### JetBrains solution
 
+**TL;DR:** Very powerful DB tool, but free only as a student, heavier on system resources and steeper learning curve.
+
 JetBrains makes a great set of database tools, available either as a stand-alone piece of software in [DataGrip](https://www.jetbrains.com/datagrip/), or integrated in an IDE in [IntelliJ IDEA](https://www.jetbrains.com/idea/). Both pieces of software are free for students by using [GitHub Education](https://github.com/education).
 
 The JetBrains guide will contain some more advanced features which VS Code doesn't have. E.g.: automatic ERD generation.
-
-**TL;DR:** Very powerful DB tool, but free only as a student, heavier on system resources and steeper learning curve.
 
 | Pros                                         | Cons                                     |
 |----------------------------------------------|------------------------------------------|
@@ -28,9 +28,9 @@ The JetBrains guide will contain some more advanced features which VS Code doesn
 
 ### Microsoft solution
 
-Database support can be added to Visual Studio Code using the [SQL Tools extension](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools) and installing [MySQL/MariaDB Drivers](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools-driver-mysql).
-
 **TL;DR:** Very basic DB tool, but free for life, lightweight and easy to use.
+
+Database support can be added to Visual Studio Code using the [SQL Tools extension](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools) and installing [MySQL/MariaDB Drivers](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools-driver-mysql).
 
 | Pros                                      | Cons                                             |
 |-------------------------------------------|--------------------------------------------------|

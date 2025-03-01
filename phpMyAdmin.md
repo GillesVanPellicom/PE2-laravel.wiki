@@ -28,7 +28,7 @@ The JetBrains guide will contain some more advanced features which VS Code doesn
 
 ### Microsoft solution
 
-Database support can be added to Visual Studio Code using the [SQL Tools extension](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltoolsl) and installing [MySQL/MariaDB Drivers](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools-driver-mysql).
+Database support can be added to Visual Studio Code using the [SQL Tools extension](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools) and installing [MySQL/MariaDB Drivers](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools-driver-mysql).
 
 **TL;DR:** Very basic DB tool, but free for life, lightweight and easy to use.
 

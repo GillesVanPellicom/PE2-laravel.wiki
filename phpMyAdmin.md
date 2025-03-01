@@ -43,7 +43,7 @@ Database support can be added to Visual Studio Code using the [SQL Tools extensi
 
 ## JetBrains guide
 
-First, choose if you want an entire new IDE, in the form of [IntelliJ IDEA](https://www.jetbrains.com/idea/). If you want a standalone database tool, download [DataGrip](https://www.jetbrains.com/datagrip/).
+First, choose if you want an entire new IDE, in the form of [IntelliJ IDEA](https://www.jetbrains.com/idea/) or if you want a standalone database tool, download [DataGrip](https://www.jetbrains.com/datagrip/).
 
 The setup process is mostly similar for both. There is only a slight difference at the beginning.
 

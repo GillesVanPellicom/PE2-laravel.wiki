@@ -73,8 +73,6 @@ If this command doesn't error and gives you the current repository status, you'v
 
 The `git status` command can be used to see the current status of the branch you are working on, and is the most basic tool to see what's going on in your repository. You might not understand everything you have just read, but it's worth remembering the command.
 
-## Our setup
-
 ## How to work on a feature
 
 When working on a new feature, you always create a branch from Development. This way, you can work on your feature without affecting the main branch. Once you are done, you can merge your branch back into Development to get your changes distributed.
@@ -222,7 +220,7 @@ git checkout Development
 git pull
 ```
 
-Now we need to merge Development into your feature branch. This can be done [here](https://github.com/GillesVanPellicom/PE2-laravel/pulls)
+Now we need to merge Development into your feature branch. This can be done [here](https://github.com/GillesVanPellicom/PE2-laravel/pulls).
 
 Press the "New pull request"-button in the top-right corner.
 

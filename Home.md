@@ -21,6 +21,7 @@ If you notice outdated or incorrect information on a page that isn’t yours, di
 - [Sprint Tracking](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Sprint-Tracking)
 - [Local Setup Process](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process)
 - [GitHub Guide](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/GitHub-Guide)
+- [phpMyAdmin / DB Guide](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Phpmyadmin)
 
 ### Coding Documentation
 

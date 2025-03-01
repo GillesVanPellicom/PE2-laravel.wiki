@@ -10,7 +10,7 @@ Below you can find a pro/con analysis of both options, accompanied by a TL;DR fo
 
 ### JetBrains solution
 
-JetBrains makes a great set of database tools, available either as a stand-alone piece of software in [DataGrip](), or integrated in an IDE in [IntelliJ IDEA](https://www.jetbrains.com/datagrip/). Both pieces of software are free for students by using [GitHub Education]().
+JetBrains makes a great set of database tools, available either as a stand-alone piece of software in [DataGrip](https://www.jetbrains.com/datagrip/), or integrated in an IDE in [IntelliJ IDEA](https://www.jetbrains.com/idea/). Both pieces of software are free for students by using [GitHub Education](https://github.com/education).
 
 The JetBrains guide will contain some more advanced features which VS Code doesn't have. E.g.: automatic ERD generation.
 

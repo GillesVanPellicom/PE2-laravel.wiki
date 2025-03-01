@@ -82,7 +82,7 @@ You can interact with the DB trough SQL by right-clicking the laravel database a
 
 If you want to generate an ERD, right-click the laravel database and select "Diagrams" > "Show Diagram":
 
-<img width="1196" alt="ss3" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/phpMyAdmin/ss3.png" />
+<img width="564" alt="ss3" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/phpMyAdmin/ss3.png" />
 
 This is a basic overview of the most important features. For more advanced features, please consult the [official JetBrains documentation](https://www.jetbrains.com/datagrip/documentation/).
 

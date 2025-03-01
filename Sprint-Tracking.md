@@ -25,7 +25,7 @@ The project can be found [here](https://GitHub.com/users/GillesVanPellicom/proje
 
 Once there, you will see three distinct tabs:
 
-![image](https://GitHub.com/user-attachments/assets/7bdaf9e8-832d-4834-a11d-3839d718ef3e)
+<img width="" alt="ss1" src="/resources/Sprint-Tracking/ss1.png" />
 
 - **[Backlog](https://GitHub.com/users/GillesVanPellicom/projects/1/views/8)**: An overview of all tasks sorted by department. They are further sorted by priority. You can filter by specific sprints in the side-panel.
 - **[My Sprint](https://GitHub.com/users/GillesVanPellicom/projects/1/views/13)**: An overview of all tasks you have ownership over, sorted by priority, for the current sprint. You can filter by completion state in the side-panel. If tasks are not yet completed and the next sprint starts, those task will not be removed, but they will become invisible on this page.
@@ -41,11 +41,11 @@ Because of the integration with GitHub, task are called "issues" in the context 
 
 First, navigate to the `issues` tab in the header of the [main repository](https://GitHub.com/GillesVanPellicom/PE2-laravel). Next, create a new issue by pressing the button `new issue` in the top-right corner of this page. You will now see a modal with available templates:
 
-![image](https://GitHub.com/user-attachments/assets/4eda30bd-656f-4569-9436-19f3493eac5f)
+<img width="" alt="ss2" src="/resources/Sprint-Tracking/ss2.png" />
 
 Press the "Create new uninitialized task" option. You'll now get a modal to create the task:
 
-![image](https://GitHub.com/user-attachments/assets/f562927e-fd9f-4d10-8fdc-285246d4d6a6)
+<img width="" alt="ss3" src="/resources/Sprint-Tracking/ss3.png" />
 
 Complete the initial creation by filling in the issue title and the description.
 
@@ -57,18 +57,18 @@ Now that your issue has been created, you will be redirected to the issue detail
 
 First, you should assign yourself to the issue. This is you taking ownership of the issue. You can also leave this option blank to make this an open task in the backlog. This way, when another team member doesn't know what to do, he can take ownership of one of said task. Do not forget this step, as without ownership, a task's story points won't be awarded to you.
 
-![image](https://GitHub.com/user-attachments/assets/fa7181b7-89f1-48e1-b2e6-9dd0477988e0)
+<img width="" alt="ss4" src="/resources/Sprint-Tracking/ss4.png" />
 
 Next, unfold the project config found in the same sidebar. This will look like so:
 
-![image](https://GitHub.com/user-attachments/assets/9caa6494-5d7d-47c1-a5b1-6aa4ce8cafa9)
+<img width="" alt="ss5" src="/resources/Sprint-Tracking/ss5.png" />
 
 You now need to fill in all the relevant information to track the issue. Don't forget to change the "uninitialized" tag.
 
-![image](https://GitHub.com/user-attachments/assets/0d842b60-8e5c-4a55-96b8-1b0632f092f1)
+<img width="" alt="ss6" src="/resources/Sprint-Tracking/ss6.png" />
 
 You can find descriptions for each field option by clicking in order to help you choose.
 
 That's it. You've just added your own task to the project. When looking in the [Backlog](https://GitHub.com/users/GillesVanPellicom/projects/1/views/8) tab, it should now look something like this:
 
-![image](https://GitHub.com/user-attachments/assets/925841c9-cc7a-477c-9ee8-307304aad4f4)
+<img width="" alt="ss7" src="/resources/Sprint-Tracking/ss7.png" />

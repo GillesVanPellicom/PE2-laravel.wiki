@@ -25,7 +25,7 @@ The project can be found [here](https://GitHub.com/users/GillesVanPellicom/proje
 
 Once there, you will see three distinct tabs:
 
-<img width="" alt="ss1" src="/resources/Sprint-Tracking/ss1.png" />
+<img width="" alt="ss1" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Sprint-Tracking/ss1.png" />
 
 - **[Backlog](https://GitHub.com/users/GillesVanPellicom/projects/1/views/8)**: An overview of all tasks sorted by department. They are further sorted by priority. You can filter by specific sprints in the side-panel.
 - **[My Sprint](https://GitHub.com/users/GillesVanPellicom/projects/1/views/13)**: An overview of all tasks you have ownership over, sorted by priority, for the current sprint. You can filter by completion state in the side-panel. If tasks are not yet completed and the next sprint starts, those task will not be removed, but they will become invisible on this page.
@@ -41,11 +41,11 @@ Because of the integration with GitHub, task are called "issues" in the context 
 
 First, navigate to the `issues` tab in the header of the [main repository](https://GitHub.com/GillesVanPellicom/PE2-laravel). Next, create a new issue by pressing the button `new issue` in the top-right corner of this page. You will now see a modal with available templates:
 
-<img width="" alt="ss2" src="/resources/Sprint-Tracking/ss2.png" />
+<img width="" alt="ss2" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Sprint-Tracking/ss2.png" />
 
 Press the "Create new uninitialized task" option. You'll now get a modal to create the task:
 
-<img width="" alt="ss3" src="/resources/Sprint-Tracking/ss3.png" />
+<img width="" alt="ss3" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Sprint-Tracking/ss3.png" />
 
 Complete the initial creation by filling in the issue title and the description.
 
@@ -57,18 +57,18 @@ Now that your issue has been created, you will be redirected to the issue detail
 
 First, you should assign yourself to the issue. This is you taking ownership of the issue. You can also leave this option blank to make this an open task in the backlog. This way, when another team member doesn't know what to do, he can take ownership of one of said task. Do not forget this step, as without ownership, a task's story points won't be awarded to you.
 
-<img width="" alt="ss4" src="/resources/Sprint-Tracking/ss4.png" />
+<img width="" alt="ss4" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Sprint-Tracking/ss4.png" />
 
 Next, unfold the project config found in the same sidebar. This will look like so:
 
-<img width="" alt="ss5" src="/resources/Sprint-Tracking/ss5.png" />
+<img width="" alt="ss5" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Sprint-Tracking/ss5.png" />
 
 You now need to fill in all the relevant information to track the issue. Don't forget to change the "uninitialized" tag.
 
-<img width="" alt="ss6" src="/resources/Sprint-Tracking/ss6.png" />
+<img width="" alt="ss6" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Sprint-Tracking/ss6.png" />
 
 You can find descriptions for each field option by clicking in order to help you choose.
 
 That's it. You've just added your own task to the project. When looking in the [Backlog](https://GitHub.com/users/GillesVanPellicom/projects/1/views/8) tab, it should now look something like this:
 
-<img width="" alt="ss7" src="/resources/Sprint-Tracking/ss7.png" />
+<img width="" alt="ss7" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Sprint-Tracking/ss7.png" />

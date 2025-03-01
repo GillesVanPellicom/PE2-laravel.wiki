@@ -72,17 +72,17 @@ Press "Test Connection" to verify the connection. If successful, press "OK" to s
 
 You have now successfully added the database. It should look something like this:
 
-<img width="308" alt="ss1" src="/resources/phpMyAdmin/ss1.png" />
+<img width="308" alt="ss1" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/phpMyAdmin/ss1.png" />
 
 Please know that the "refresh"-button is contextual. This means you need to have the laravel db selected for the button to refresh this database.
 
 You can interact with the DB trough SQL by right-clicking the laravel database and selecting "Query Console":
 
-<img width="564" alt="ss2" src="/resources/phpMyAdmin/ss2.png" />
+<img width="564" alt="ss2" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/phpMyAdmin/ss2.png" />
 
 If you want to generate an ERD, right-click the laravel database and select "Diagrams" > "Show Diagram":
 
-<img width="1196" alt="ss3" src="/resources/phpMyAdmin/ss3.png" />
+<img width="1196" alt="ss3" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/phpMyAdmin/ss3.png" />
 
 This is a basic overview of the most important features. For more advanced features, please consult the [official JetBrains documentation](https://www.jetbrains.com/datagrip/documentation/).
 

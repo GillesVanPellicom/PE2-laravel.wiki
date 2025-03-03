@@ -108,6 +108,8 @@ Fill in the connection details as follows:
 - Password mode: `Save as plaintext in settings`
 - Password: `password`
 
+These values assume you've used the [Local Setup Process](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process) to install your DB.
+
 Press "Test Connection" to verify the connection. If successful, press "OK" to save the connection.
 
 You now have access to the database in the "SQLTools" tab. Code completions will now also take database context into account.

@@ -145,7 +145,7 @@ Once you are happy with the changes you've staged, you can commit them like so:
 git commit -m "Meaningful commit message"
 ```
 
-Keep commits small, manageable and isolated. Don't just put 3 days of work which you spent on 6 separate features in one single commit and push it. Make sure to save all meaningful changes as a single commit, and develop separate features on separate branches. This approach requires a bit of discipline but has many advantages and is great for rectifying screw-ups.
+Keep commits small, manageable and isolated. Don't just put 3 days of work which you spent on 6 separate features in one single commit and push it. Make sure to save your feature as commits on that feature branch, and develop separate features on separate branches. This approach requires a bit of discipline but has many advantages and is great for rectifying screw-ups.
 
 Since commit messages are public and will be used to communicate, check and reference pieces of code, we should take care to keep a certain standard, as with all team communication:
 

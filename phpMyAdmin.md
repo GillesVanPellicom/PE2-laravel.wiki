@@ -10,11 +10,11 @@ Below you can find a pro/con analysis of both options, accompanied by a TL;DR fo
 
 ### JetBrains solution
 
+**TL;DR:** Very powerful DB tool, but free only as a student, heavier on system resources and steeper learning curve.
+
 JetBrains makes a great set of database tools, available either as a stand-alone piece of software in [DataGrip](https://www.jetbrains.com/datagrip/), or integrated in an IDE in [IntelliJ IDEA](https://www.jetbrains.com/idea/). Both pieces of software are free for students by using [GitHub Education](https://github.com/education).
 
 The JetBrains guide will contain some more advanced features which VS Code doesn't have. E.g.: automatic ERD generation.
-
-**TL;DR:** Very powerful DB tool, but free only as a student, heavier on system resources and steeper learning curve.
 
 | Pros                                         | Cons                                     |
 |----------------------------------------------|------------------------------------------|
@@ -28,9 +28,9 @@ The JetBrains guide will contain some more advanced features which VS Code doesn
 
 ### Microsoft solution
 
-Database support can be added to Visual Studio Code using the [SQL Tools extension](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools) and installing [MySQL/MariaDB Drivers](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools-driver-mysql).
+**TL;DR:** Very basic DB tool, but free for life, integrates with VS Code, lightweight and easy to use.
 
-**TL;DR:** Very basic DB tool, but free for life, lightweight and easy to use.
+Database support can be added to Visual Studio Code using the [SQL Tools extension](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools) and installing [MySQL/MariaDB Drivers](https://marketplace.visualstudio.com/items?itemName=mtxr.sqltools-driver-mysql).
 
 | Pros                                      | Cons                                             |
 |-------------------------------------------|--------------------------------------------------|
@@ -82,7 +82,7 @@ You can interact with the DB trough SQL by right-clicking the laravel database a
 
 If you want to generate an ERD, right-click the laravel database and select "Diagrams" > "Show Diagram":
 
-<img width="1196" alt="ss3" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/phpMyAdmin/ss3.png" />
+<img width="564" alt="ss3" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/phpMyAdmin/ss3.png" />
 
 This is a basic overview of the most important features. For more advanced features, please consult the [official JetBrains documentation](https://www.jetbrains.com/datagrip/documentation/).
 
@@ -107,6 +107,8 @@ Fill in the connection details as follows:
 - Username: `root`
 - Password mode: `Save as plaintext in settings`
 - Password: `password`
+
+These values assume you've used the [Local Setup Process](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Local-Setup-Process) to install your DB.
 
 Press "Test Connection" to verify the connection. If successful, press "OK" to save the connection.
 

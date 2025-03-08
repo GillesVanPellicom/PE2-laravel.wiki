@@ -123,13 +123,36 @@ Start Docker up again.
 
 For this step, I'm assuming you already have [git](https://git-scm.com/downloads) installed and that you are already logged in to GitHub on git. If not, complete [step 1 and 2 from this guide](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/GitHub-Guide) first.
 
+### Windows
+
+Since WSL to windows I/O operations are slow, we'll be placing the project internally in the wsl system.
+
+Open a WSL terminal, create a project folder and navigate to it:
+
+```sh
+wsl
+mkdir ~/project
+cd ~/project
+```
+
+Now clone the repository:
+
+```sh
+git clone https://GitHub.com/GillesVanPellicom/PE2-laravel/
+```
+
+Git will now download the project and initialize local version control.
+
+
+### macOS, Linux
+
 Navigate to the directory where you want to store the project and run the following command:
 
 ```sh
 git clone https://GitHub.com/GillesVanPellicom/PE2-laravel/
 ```
 
-git will now download the project and initialize local version control.
+Git will now download the project and initialize local version control.
 
 ## 3) Initialize the docker container
 

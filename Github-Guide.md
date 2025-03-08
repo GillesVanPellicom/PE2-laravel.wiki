@@ -212,7 +212,7 @@ git push
 
 When your feature is ready to be merged, there is a special procedure in place to make sure the merge isn't going to break the entire codebase.
 
-First, we merge the latest version of the Development branch with your own branch. When this is done you need to test your entire feature and any applicable parts of the software such as migrations, db seeds, etc. This is because it could be that when you branched from Development, a conflict wasn't there, but now there is. E.g.: if someone created a table named "jobs" and pushed this to migrations. Let's say your feature also creates a table named "jobs". Now we have a conflict. This is why we check first.
+First, we merge the latest version of the Development branch with your own branch. When this is done you need to test your entire feature and any applicable parts of the software such as migrations, db seeds, etc. This is because it could be that when you branched from Development, a conflict wasn't there, but now there is. E.g.: if someone created a table named "jobs" and pushed this to migrations. Let's say your feature also creates a table named "jobs". Now we have a conflict. This is why we check first. It could also be that in the time you've taken to build a fix, there have been new changes which again break your feature. So you keep merging development into your feature branch until there are no errors from the first time. Only then you merge your feature into Development.
 
 After you've commited all your changes and pushed them to the GitHub, return to the Development branch and fetch the latest changes.
 
@@ -221,19 +221,48 @@ git checkout Development
 git pull
 ```
 
-Now we need to merge Development into your feature branch. This can be done [here](https://GitHub.com/GillesVanPellicom/PE2-laravel/pulls).
+You might need to commit or stash any outstanding changes to make sure the checkout command doesn't abort.
 
-> For advanced users: we do not merge/rebase in CLI. Always use pull requests. Squashing is disable all together.
+Now we need to merge Development into your feature branch. This is done like so:
 
-Press the "New pull request"-button in the top-right corner.
+```sh
+git checkout your_feature_branch # Make sure you are in the correct branch. Important.
+git merge Development
+```
 
-Now you need to choose which branch to merge into which branch. "base" is the branch which will be merged into. First, we Development into your feature branch, so you can test any changes and solve merge conflicts.
+Git will either tell you the merge completed automatically, or it will tell you there are conflicts. If there are conflicts, you need to resolve them. If not, you can skip the conflict resolution step.
+
+### Resolving conflicts
+
+When you have a conflict, you need to resolve it. This is done by opening the conflicting file as given by git. 
+
+Watch one of the two videos to understand how to resolve conflicts. Depending on your editor of choice. 
+ - [Microsoft VS Code](https://www.youtube.com/watch?v=HosPml1qkrg) 
+ - [JetBrains brand IDE's](https://www.youtube.com/watch?v=mSfq1SoMocg).
+
+Or if you prefer a written guide:
+ - [Microsoft VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview#_merge-conflicts)
+ - [JetBrains brand IDE's](https://www.jetbrains.com/help/idea/resolve-conflicts.html)
+
+### After merging Development into your feature branch
+
+Once you have successfully merged Development into your feature branch, you need to test your feature. Run all migrations, seeds, tests, etc. If your feature works first time, you can merge it into Development, but only if you do it immediately after. Don't wait an hour. 
+
+If you waited or if your feature didn't work first time, re-run the entire "merge Development into feature" procedure. Keep doing this until your feature works first-time.
+
+### Merging your feature into Development
+
+Merging your feature into development is done as such:
+
+Go to the GitHub repository > pull requests > "New pull request"-button in the top-right corner.
+
+Now you need to choose which branch to merge into which branch. "base" is the branch which will be merged into. In our case, we want to merge into Development. "compare" is the branch which will be merged. In our case, this is your feature branch.
 
 <img width="436" alt="ss1" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Github-Guide/ss1.png" />
 
-> In the picture, the base branch is called "cookies" because I forgot to edit in a real feature branch name. In practice, it would look more like "base: Julien/initial_database_migrations"
+> In the picture, the base branch is called "cookies" because I forgot to edit in a real feature branch name. In practice, it would look more like "base: Julien/initial_database_migrations". Also, the base will always be "Development", these pictures are from an older procedure where we didn't always merge into "Development". We don't do that anymore since it causes protection conflicts.
 
-Once you've selected your base and reference, GitHub will check if it can automatically merge or not. If it knows how it'll say "able to merge", and you can proceed by pressing the "create pull request"-button. If there are any merge conflicts, you should be able to fix them either now or further along the road. Below, a picture of how this should look when a merge is automatically possible:
+Once you've selected your base and reference, GitHub will check if it can automatically merge or not. In theory you should have solved all conflicts earlier on so you won't ever get this issue. If it knows how to merge it'll say "able to merge", and you can proceed by pressing the "create pull request"-button. If there are any merge conflicts, you should be able to fix them either now or further along the road. Below, a picture of how this should look when a merge is automatically possible:
 
 <img width="1690" alt="ss2" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Github-Guide/ss2.png" />
 
@@ -249,21 +278,15 @@ If not, you can't merge until all merge conflicts are resolved. If your merge fa
 
 Once you merged the branches, your PR will look like this:
 
-<img width="1349" alt="ss5" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Github-Guide/ss5.png" />
-
-Now you can test if your feature will work on the latest development version. Don't press "Delete branch", obviously.
-
-Once you've fixed all potential issues, commited and pushed them to your feature branch, you can now redo the entire "pull Development into feature branch"-procedure in case any bugs snack in the code in the time when you were fixing conflicts.
-
-Once a Dev-feature merge runs first time without issues, you can now merge your feature branch into the Development branch. So that would be a PR merge with base: Development and compare: feature branch.
-
-<img width="182" alt="ss6" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Github-Guide/ss6.png" />
-
-Follow the exact same PR steps as previously described. This time, no merge conflicts or issues should occur, since you tested for this in your own branch, away from Development. Once the merge is done, and you are finished developing your feature, you can remove your feature branch by pressing the "delete branch"-button in the PR.
-
 <img width="1352" alt="ss7" src="https://github.com/GillesVanPellicom/PE2-laravel/wiki/resources/Github-Guide/ss7.png" />
 
-In theory, you shouldn't be able to do anything wrong with the delete button. If you accidentally press delete when targeting Development branch, you should be denied. If you press delete on your feature branch, all changes should be merged so if you'd ever need to work on them again you could just create a new branch.
+You have now successfully merged your feature into Development.
+
+Now, since we only use a feature branch for one single feature, then remove it and make a new branch at the head of Development, you need to remove your now merged feature branch.
+
+Press the "Delete branch" button as seen above.
+
+In theory, you shouldn't be able to do anything wrong with the delete button. If you accidentally press delete when targeting the main or Development branch, you should be denied. If you press delete on your feature branch, all changes should already be merged so if you'd ever need to work on them again you could just create a new branch.
 
 ## GitHub rules
 

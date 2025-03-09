@@ -32,6 +32,7 @@ Rebuild the containers:
 
 ```sh
 ./vendor/bin/sail up -d
+# Don't forget to re run npm install, migrations, seeders, etc...
 ```
 
 Navigate to [localhost](http://localhost/) to check if the migration was successful. There should be about a 96.67% to 99.98% increase in load times, depending on your hardware.

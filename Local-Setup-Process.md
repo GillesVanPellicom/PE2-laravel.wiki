@@ -209,25 +209,23 @@ wsl # Only execute this command if your OS is windows and if you are not current
 ./vendor/bin/sail shell
 ```
 
+Run the laravel composer:
+```sh
+composer install
+```
+
 Fetch node modules:
 
 ```sh
 npm install
 ```
 
-Generate the database:
+Generate the database and seed with test/production data:
 
 ```sh
-
-php artisan migrate:fresh
+php artisan migrate:fresh --seed
 ```
 
-Seed the database with test/production data:
-
-```sh
-
-php artisan db:seed
-```
 
 Finally, navigate to [localhost](http://localhost/) in your browser to verify that the app is running.
 

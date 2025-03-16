@@ -1,0 +1,50 @@
+In this project we use the general laravel `User` object to authenticate both customers and employees. Below is a guide on how to implement the authenticaton system.
+### ⚠️ NOTICE
+> Currently there is no way to check what type of employee an authenticated user is, this will be implemented when we combine the authentication system with the permission system.
+## Accessing the Authenticated User
+You can access the authenticated user by either using the `Auth` facade or the `auth()` helper function.
+#### Using the Auth Facade:
+```php
+use Illuminate\Support\Facades\Auth;
+$user = Auth::user();
+```
+#### Using the auth() Helper Function:
+```php
+$user = auth()->user();
+```
+## Retrieving User Information
+Once you have the authenticated user object, you can retrieve user information like this:
+#### For items that are in the user table:
+```php
+$user = Auth::user();
+
+$first_name = $user->first_name;
+$last_name = $user->last_name;
+$email = $user->email;
+$birth_date = $user->birth_date;
+$phone_number = $user->phone_number;
+```
+#### For items that are not in the user table:
+```php
+$user = Auth::user();
+
+$street = $user->address->street;
+$house_number = $user->address->house_number;
+$bus_number = $user->address->bus_number;
+
+$city = $user->address->city->name;
+$postcode = $user->address->city->postcode;
+
+$country_name = $user->address->city->country_name;
+```
+## Checking if a User is Authenticated
+You can check if a user is authenticated using the `check` method. This can especially be usefull when used in routes. Here is an example from `web.php`.
+```php
+Route::get('/customers', function () {
+    if (!Auth::check()) { // check if the user is logged in
+        return redirect()->route('auth.login'); // if the user isn't logged in send the user to the login page
+    }
+    return view('customers'); // if the user is logged in, they will be send to the desired page
+})->name('customers');
+```
+A guide for checking if the user is a customer or an employee will be added to this document very soon.

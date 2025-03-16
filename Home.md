@@ -27,4 +27,4 @@ If you notice outdated or incorrect information on a page that isn’t yours, di
 
 - [Permission System](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Permission-System)
 - [Console I/O](https://GitHub.com/GillesVanPellicom/PE2-laravel/wiki/Console-I%E2%B3%86O)
-
+- [Authentication System](https://github.com/GillesVanPellicom/PE2-laravel/wiki/Authentication-System)

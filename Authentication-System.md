@@ -47,7 +47,7 @@ if (Auth::check()) { // check if the user is logged in
 
 If you need a whole route to be only accessible if a user is logged you you should use the Authenticate middleware, here is an example:
 ```php
-Route::middleware([Authenticate::class])->group(function () {
+Route::middleware("authenticate")->group(function () {
     Route::get('/courier/route', [CourierController::class, "route"])->name('courier.route');
     Route::get('/courier/packages', [CourierController::class, "packages"])->name('courier.packages');
 });

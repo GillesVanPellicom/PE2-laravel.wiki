@@ -38,13 +38,19 @@ $postcode = $user->address->city->postcode;
 $country_name = $user->address->city->country_name;
 ```
 ## Checking if a User is Authenticated
-You can check if a user is authenticated using the `check` method. This can especially be usefull when used in routes. Here is an example from `web.php`.
+You can check if a user is authenticated using the `check` method.
 ```php
-Route::get('/customers', function () {
-    if (!Auth::check()) { // check if the user is logged in
-        return redirect()->route('auth.login'); // if the user isn't logged in send the user to the login page
-    }
-    return view('customers'); // if the user is logged in, they will be send to the desired page
-})->name('customers');
+if (Auth::check()) { // check if the user is logged in
+    // Run the code you want to run    
+}
 ```
+
+If you need a whole route to be only accessible if a user is logged you you should use the Authenticate middleware, here is an example:
+```php
+Route::middleware([Authenticate::class])->group(function () {
+    Route::get('/courier/route', [CourierController::class, "route"])->name('courier.route');
+    Route::get('/courier/packages', [CourierController::class, "packages"])->name('courier.packages');
+});
+```
+
 A guide for checking if the user is a customer or an employee will be added to this document very soon.

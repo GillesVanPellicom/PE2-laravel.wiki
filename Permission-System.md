@@ -223,6 +223,17 @@ This will result in an output similar to the following:
 +------------------------+-------+----------+------+
 ```
 
+## Adding a user to a role
+
+User should only be assigned a role once. Either in the seeder if you want to test or when a manager assigns someone a role.
+Here is a quick example of how to add a user to a role.
+
+(UserSeeder.php)
+```php
+$user = User::find(5);
+$user->assignRole("courier");
+```
+
 ## Utilizing permissions in code
 
 If you want a route to be accessible with certain permissions you use the `permission` middleware

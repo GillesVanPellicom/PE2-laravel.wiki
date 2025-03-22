@@ -225,6 +225,12 @@ This will result in an output similar to the following:
 
 ## Utilizing permissions in code
 
+If you want a route to be accessible with certain permissions you use the `permission` middleware
+
+```php
+Route::get('/courier/route', [CourierController::class, "route"])->middleware("permission:courier.route")->name('courier.route');
+```
+
 The permission system lets you use Laravel's native `@can` blade directive to check if a user has a certain permission. E.g.:
 
 ```php

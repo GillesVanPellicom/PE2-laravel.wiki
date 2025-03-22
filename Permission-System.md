@@ -234,7 +234,7 @@ Route::get('/courier/route', [CourierController::class, "route"])
 
 The permission system lets you use Laravel's native `@can` blade directive to check if a user has a certain permission. E.g.:
 
-```php
+```blade
 <body>
 @can('articles.edit.own')
   <h1>Edit article</h1>
@@ -244,7 +244,7 @@ The permission system lets you use Laravel's native `@can` blade directive to ch
 
 Or, with manual variable fetching:
 
-```php
+```blade
 // HTML code...
 @if(auth()->user()->can('articles.edit.own'))
 //
@@ -253,14 +253,14 @@ Or, with manual variable fetching:
 
 You can use `@can`, `@cannot`, `@canany`, and `@guest` to test for permission-related access. You can also mix other conditions but only in the `@if` directive. E.g.:
 
-```php
+```blade
 // HTML code...
 @cannot('posts.view.any')
 //
 @endcan
 ```
 
-```php
+```blade
 // HTML code...
 @if(auth()->user()->can('posts.view.any') || (auth()->user()->can('posts.view.own') && other_condition))
 //  

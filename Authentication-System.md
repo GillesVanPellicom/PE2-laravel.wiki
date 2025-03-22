@@ -54,7 +54,7 @@ Route::middleware("auth")->group(function () {
     Route::get('/courier/packages', [CourierController::class, "packages"])->name('courier.packages');
 });
 ```
-Or if you want to check if the user is not logged in
+Or if you want to check if the user is not logged in use the `guest` middleware
 ```php
 Route::get('/login', function () {
     return view('auth.login');

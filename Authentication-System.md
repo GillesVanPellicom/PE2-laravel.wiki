@@ -54,6 +54,12 @@ Route::middleware("auth")->group(function () {
     Route::get('/courier/packages', [CourierController::class, "packages"])->name('courier.packages');
 });
 ```
+Or if you want to check if the user is not logged in
+```php
+Route::get('/login', function () {
+    return view('auth.login');
+})->middleware("guest")->name('auth.login');
+```
 
 #### In html (blade)
 If there is certain html code you only want to be visible if the user is logged in you can use the `@auth` & `@endauth` tags

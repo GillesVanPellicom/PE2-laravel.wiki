@@ -38,16 +38,16 @@ $postcode = $user->address->city->postcode;
 $country_name = $user->address->city->country_name;
 ```
 ## Checking if a User is Authenticated
+#### In back end code
 You can check if a user is authenticated using the `check` method.
 ```php
-#### In back end code
 if (Auth::check()) { // check if the user is logged in
     // Run the code you want to run    
 }
 ```
 
 #### In routes
-If you need a whole route to be only accessible if a user is logged you you should use the Authenticate middleware, here is an example:
+If you need a whole route to be only accessible if a user is logged you you should use the `auth` middleware, here is an example:
 ```php
 Route::middleware("auth")->group(function () {
     Route::get('/courier/route', [CourierController::class, "route"])->name('courier.route');

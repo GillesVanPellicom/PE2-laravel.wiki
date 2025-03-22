@@ -40,11 +40,13 @@ $country_name = $user->address->city->country_name;
 ## Checking if a User is Authenticated
 You can check if a user is authenticated using the `check` method.
 ```php
+#### In back end code
 if (Auth::check()) { // check if the user is logged in
     // Run the code you want to run    
 }
 ```
 
+#### In routes
 If you need a whole route to be only accessible if a user is logged you you should use the Authenticate middleware, here is an example:
 ```php
 Route::middleware("auth")->group(function () {
@@ -53,6 +55,7 @@ Route::middleware("auth")->group(function () {
 });
 ```
 
+#### In html (blade)
 If there is certain html code you only want to be visible if the user is logged in you can use the `@auth` & `@endauth` tags
 ```blade
 @auth

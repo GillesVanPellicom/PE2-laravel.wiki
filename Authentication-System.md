@@ -47,10 +47,30 @@ if (Auth::check()) { // check if the user is logged in
 
 If you need a whole route to be only accessible if a user is logged you you should use the Authenticate middleware, here is an example:
 ```php
-Route::middleware("authenticate")->group(function () {
+Route::middleware("auth")->group(function () {
     Route::get('/courier/route', [CourierController::class, "route"])->name('courier.route');
     Route::get('/courier/packages', [CourierController::class, "packages"])->name('courier.packages');
 });
+```
+
+If there is certain html code you only want to be visible if the user is logged in you can use the `@auth` & `@endauth` tags
+```blade
+@auth
+    <form action="{{ route('auth.logout') }}" method="POST" class="mb-6">
+        @csrf
+        <button type="submit" class=" text-white py-2 px-4 rounded-md">Sign Out</button>
+    </form>
+@endauth
+```
+
+If you want to do the opposite and check if the user is not logged in use `@guest` & `@endguest`
+```blade
+@guest
+    <a href="{{ route('auth.login') }}">Login</a>
+    <br>
+    <a href="{{ route('auth.register') }}">Register</a>
+    <br>
+@endguest
 ```
 
 A guide for checking if the user is a customer or an employee will be added to this document very soon.

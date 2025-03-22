@@ -240,7 +240,7 @@ If you want a route to be accessible with certain permissions you use the `permi
 
 ```php
 Route::get('/courier/route', [CourierController::class, "route"])
-    ->middleware("permission:courier.route")->name('courier.route');
+    ->middleware("permission:example.permission.view")->name('courier.route');
 ```
 
 The permission system lets you use Laravel's native `@can` blade directive to check if a user has a certain permission. E.g.:

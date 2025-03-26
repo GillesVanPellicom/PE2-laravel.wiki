@@ -177,7 +177,7 @@ To add your own inheritance, you can define them in the `$roleInheritance` array
 ```php
   // BEGIN: distribution center inheritance
   private array $roleInheritance = [
-    'employee' => 'group_B3',
+    'employee' => ['group_B3'],
   ];
   // END: distribution center inheritance
 ```
@@ -185,13 +185,13 @@ To add your own inheritance, you can define them in the `$roleInheritance` array
 Where:
 
 ```php
-'<parent_role>' => '<child_role>',
+'<parent_role>' => ['<child_role1>', '<child_role2>'],
 ```
 
 or in other words:
 
 ```php
-'<inheritee>' => '<inheritor>',
+'<inheritee>' => ['<inheritor>'],
 ```
 
 In this example, the `group_B3` role inherits all permissions from the `employee` role. This inheritance means that if new permission nodes are added to the `employee` role, these will automatically be available to the `group_B3` role upon re-initialisation of the permission system.

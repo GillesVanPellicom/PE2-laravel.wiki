@@ -12,7 +12,96 @@ This update introduces a **clear separation between client-side and workspace (a
 - **Role-based redirection**: Users are redirected to workspace pages based on their roles (e.g., courier, HR, pickup).
 - **Workspace routes** are protected with authentication and role-based access control.
 - **Dynamic homepage redirection** depending on user permissions.
+
+# 🆕 Added Role: **Business Client**
+
+## Overview
+
+As part of this update, we’ve introduced a new role: **Business Client**. This role is specifically designed for business users who need access to company-specific data but do not require access to internal workspace features. The **Business Client** role is focused on providing relevant data while ensuring security and proper access control.
+
+## Business Client Role
+
+- **Access**: The **Business Client** role allows users to view company-related information and reports that are specific to their business relationship.
   
+- **Permission Control**: Business clients can only access a subset of routes explicitly granted to them. This includes things like the company dashboard and company-specific data.
+  
+- **Authorization**: Access to the business client pages is granted via permission-based middleware, ensuring that users with the `business.client` role have exclusive access to these pages.
+
+![Dropdown](https://github.com/user-attachments/assets/1a0f8926-f072-40ea-a3cb-13a813bf1f87)
+
+## Company Dashboard (`/company-dashboard`)
+
+### Overview
+
+The **Company Dashboard** page is introduced as a key resource for business clients. This page will provide insights and reports relevant to their business activities, such as:
+
+- **Company Overview**: A summary of important business metrics and performance indicators.
+- **Reports**: Business clients can view various reports, like delivery performance or company statistics.
+- **Company Data**: Access real-time data regarding their company’s logistics, performance, and operations.
+
+### Access Control
+
+- **Permissions**: The access to the **Company Dashboard** is protected by the `permission:business.client` middleware. Only users with this permission can access the `/company-dashboard` page.
+
+- **Route Example**: The route for the **Company Dashboard** is protected by the middleware, ensuring only authorized users can access it.
+
+    Example route definition:
+
+    ```php
+    Route::middleware('auth')
+        ->group(function () {
+            // Business Client Dashboard route
+            Route::get('/company-dashboard', [PackageController::class::class, 'companyDashboard'])
+                ->middleware(['permission:business_client.view'])
+                ->name('packages.company-dashboard');
+        });
+    ```
+
+    - The `permission:business.client` middleware ensures that only **Business Client** users can access the **/company-dashboard** route.
+
+## Redirection System
+
+### Purpose of Redirection
+
+The redirection system ensures that users are directed to the appropriate page after they log in, based on their assigned roles and permissions. This system dynamically checks the user’s role and provides a customized experience, directing them to their respective pages.
+
+### Overview of Redirection Logic
+
+1. **Guest/User**: Users without specific roles (like a business client) are redirected to the **home page** (`/`), or another default page that does not require authentication.
+
+2. **Authenticated Users**: After authentication, the user is redirected based on their role and permissions. Each role has its own redirection path:
+   - user roles (like courier, HR, etc.) are redirected to their respective dashboards within the **workspace**.
+
+### Example Redirection Logic
+
+Here’s how the redirection system can be implemented in the routes:
+
+```php
+Route::middleware('auth')
+    ->group(function () {
+        Route::get('/', function () {
+            $user = auth()->user();
+
+            // Redirect to admin dashboard if the user is an admin
+            if (auth()->user()->hasPermissionTo('*')) {
+                return redirect()->route('real-homepage');
+            }
+
+            // Redirect to the workspace based on the role
+            if (auth()->user()->hasAnyPermission(['courier.route', 'scan.deliver', 'courier.packages', 'scan'])) {
+                return redirect()->route('workspace.courier.scan');
+            }
+
+            if (auth()->user()->hasAnyPermission(['HR.checkall', 'HR.create', 'HR.assign', 'employee'])) {
+                return redirect()->route('workspace.employees.index');
+            }
+            .....
+
+            // Default fallback
+            return redirect()->route('welcome');
+        });
+    });
+ ```
 # 🛠 Implementation Details
 
 ## Client Routes (`/`)

@@ -80,7 +80,6 @@ Here’s how the redirection system can be implemented in the routes:
 Route::middleware('auth')
     ->group(function () {
         Route::get('/', function () {
-            $user = auth()->user();
 
             // Redirect to admin dashboard if the user is an admin
             if (auth()->user()->hasPermissionTo('*')) {

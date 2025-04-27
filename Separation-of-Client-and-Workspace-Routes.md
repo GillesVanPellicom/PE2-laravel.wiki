@@ -6,6 +6,9 @@ This update introduces a **clear separation between client-side and workspace (a
 
 - The **default client homepage** is now available at `/` (root route).
 - All **workspace/admin pages** are grouped under the `/workspace` prefix.
+  
+![Dropdown](https://github.com/user-attachments/assets/f98c3604-5173-40cb-b3bd-21ab3c699f12)
+
 - **Role-based redirection**: Users are redirected to workspace pages based on their roles (e.g., courier, HR, pickup).
 - **Workspace routes** are protected with authentication and role-based access control.
 - **Dynamic homepage redirection** depending on user permissions.

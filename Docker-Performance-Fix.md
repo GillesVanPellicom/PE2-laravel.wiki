@@ -35,7 +35,7 @@ Rebuild the containers:
 # Don't forget to re run npm install, migrations, seeders, etc...
 ```
 
-Navigate to [localhost](http://localhost/) to check if the migration was successful. There should be about a 96.67% to 99.98% increase in load times, depending on your hardware.
+Navigate to [localhost](http://localhost/) to check if the migration was successful. There should be about a 96.67% to 99.98% decrease in load times, depending on your hardware.
 
 Lastly, you'll need to connect your editor of choice to the WSL file system, as to be able to edit the project. As always, skip to the section about either VS Code or JetBrains IDE's:
 

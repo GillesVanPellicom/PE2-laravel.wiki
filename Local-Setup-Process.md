@@ -206,24 +206,7 @@ Enter sail shell:
 
 ```sh
 wsl # Only execute this command if your OS is windows and if you are not currently in an Ubuntu shell.
-./vendor/bin/sail shell
-```
-
-Run the laravel composer:
-```sh
-composer install
-```
-
-Fetch node modules:
-
-```sh
-npm install
-```
-
-Generate the database and seed with test/production data:
-
-```sh
-php artisan migrate:fresh --seed
+./scripts/init.sh # Handles project-wide initialization from dependancies fetching to database seeding.
 ```
 
 

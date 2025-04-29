@@ -202,11 +202,9 @@ Remember, you will have to run this command every time you open a new terminal w
 
 With a terminal still in the root directory of the project:
 
-Enter sail shell:
-
 ```sh
 wsl # Only execute this command if your OS is windows and if you are not currently in an Ubuntu shell.
-./scripts/init.sh # Handles project-wide initialization from dependancies fetching to database seeding.
+./scripts/init.sh # Handles project-wide initialization from dependancy fetching to database seeding.
 ```
 
 

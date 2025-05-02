@@ -81,5 +81,3 @@ If you want to do the opposite and check if the user is not logged in use `@gues
     <br>
 @endguest
 ```
-
-A guide for checking if the user is a customer or an employee will be added to this document very soon.
